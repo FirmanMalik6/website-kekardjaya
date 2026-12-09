@@ -159,25 +159,25 @@ window.KATALOG_DATA = {
         ]
       },
       {
-        nama: "Lemari Bawah Tangga Custom",
-        gambar: "",
-        harga: "Hubungi untuk Harga",
-        deskripsi: "Pemanfaatan ruang bawah tangga menjadi lemari penyimpanan atau rak display yang rapi dan presisi.",
+        nama: "Kitchen Set Dapur Aluminium ACP",
+        gambar: "images/katalog/1.jpg",
+        harga: "Rp. 2.110.000",
+        deskripsi: "Kitchen set aluminium dengan beragam model dana dapat disesuaikan tata letaknya dengan kebutuhan dapur Anda. Anti rayap dan tidak mudah berkarat.",
         spesifikasi: [
-          "Desain mengikuti kemiringan tangga",
-          "Anti-rayap & anti-jamur",
-          "Finishing rapi sesuai interior rumah"
+          "Rangka aluminium serta panel ACP",
+          "Finishing rapi sesuai interior rumah",
+          "Tahan air dan mudah dibersihkan"
         ]
       },
       {
-        nama: "Lemari Pakaian & Etalase Aluminium",
-        gambar: "",
-        harga: "Hubungi untuk Harga",
-        deskripsi: "Lemari pakaian, kabinet kamar mandi, hingga etalase toko dengan rangka aluminium dan kaca custom.",
+        nama: "Kitchen Set Aluminium Custom Minimalis Modern Kabinet Dapur Atas Bawah ACP",
+        gambar: "images/katalog/Shopee_carousel_catalog_kitchen_set_6dfa0395.jpg",
+        harga: "Rp. 2.115.000",
+        deskripsi: "Kitchen set aluminium yang bergaya soft dengan warna putih elegan dan dapat disesuaikan dengan ukuran dapur Anda",
         spesifikasi: [
-          "Model: Pintu Sliding / Swing",
-          "Opsi Kaca: Cermin, Clear, Riben",
-          "Ukuran custom sesuai ruangan"
+          "Model japanese style",
+          "Soft design",
+          "Handle tersembunyi menambah kesan premium"
         ]
       }
     ]
