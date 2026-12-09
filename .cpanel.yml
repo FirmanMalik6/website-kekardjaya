@@ -1,7 +1,7 @@
 ---
 deployment:
   tasks:
-    - export DEPLOYPATH=/home/<user_cpanel>/public_html/
+    - export DEPLOYPATH=/home/kekardja/public_html/
     - /bin/cp -f index.html $DEPLOYPATH
     - /bin/cp -f katalog.html $DEPLOYPATH
     - /bin/cp -Rf js $DEPLOYPATH
