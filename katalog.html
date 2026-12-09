@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Katalog Produk &amp; Layanan - PT KEKAR DJAYA ALUMINDO</title>
+  <meta name="description" content="Katalog lengkap produk dan layanan PT Kekar Djaya Alumindo: Kusen Aluminium, Kusen Lengkung, Bending Custom, Furniture Aluminium, Partisi Kaca, Baja Ringan, Plafon, Besi Tempa, Stainless Steel, Bangun Baru &amp; Bongkar Gedung.">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body class="bg-zinc-100 text-zinc-800 font-sans antialiased flex flex-col min-h-screen">
+
+  <!-- Top Bar Contact & Social Media -->
+  <div class="bg-zinc-950 text-zinc-300 text-xs py-2 px-4 border-b border-zinc-800">
+    <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-2">
+      <div class="flex flex-wrap items-center space-x-4">
+        <span class="hidden sm:inline"><i class="fa-solid fa-location-dot text-amber-400 mr-1.5"></i>Jl. Sholeh Iskandar No 80, Kayu Manis, Bogor</span>
+        <span><i class="fa-solid fa-clock text-amber-400 mr-1.5"></i>Senin - Sabtu: 08.00 - 17.00 WIB</span>
+      </div>
+
+      <div class="flex items-center space-x-3 text-sm">
+        <span class="text-xs text-zinc-400 hidden md:inline">Ikuti Kami:</span>
+        <a href="https://youtube.com/@muhnizarsyarief?si=kYhC1F0byvSTD_RB" target="_blank" class="hover:text-red-500 transition" title="YouTube">
+          <i class="fa-brands fa-youtube"></i>
+        </a>
+        <a href="https://www.instagram.com/kekardjayaalumindo" target="_blank" class="hover:text-amber-400 transition" title="Instagram">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+        <a href="https://www.facebook.com/share/1DsCMbcDfX/" target="_blank" class="hover:text-amber-400 transition" title="Facebook">
+          <i class="fa-brands fa-facebook"></i>
+        </a>
+        <a href="https://www.tiktok.com/@kekardjayaalumindo" target="_blank" class="hover:text-white transition" title="TikTok">
+          <i class="fa-brands fa-tiktok"></i>
+        </a>
+        <a href="https://tk.tokopedia.com/ZSbPTbAkj/" target="_blank" class="bg-green-600 hover:bg-green-700 text-white font-bold text-[10px] px-2 py-0.5 rounded transition" title="Tokopedia">
+          Tokopedia
+        </a>
+        <a href="https://id.shp.ee/aXK7TWPg?share_channel_code=1" target="_blank" class="bg-orange-600 hover:bg-orange-700 text-white font-bold text-[10px] px-2 py-0.5 rounded transition" title="Shopee">
+          Shopee
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header / Nav -->
+  <header class="bg-zinc-900 shadow-xl sticky top-0 z-40 border-b border-zinc-800">
+    <div class="max-w-7xl mx-auto px-4 py-3 flex justify-between items-center">
+      <a href="index.html" class="flex items-center space-x-3">
+        <img src="logo.jpg" alt="PT Kekar Djaya Alumindo Logo" class="h-12 w-auto object-contain rounded shadow-md border border-amber-500/30">
+        <div>
+          <span class="block text-sm sm:text-base font-black text-amber-400 uppercase tracking-wider leading-none">PT KEKAR DJAYA</span>
+          <span class="block text-[10px] sm:text-xs font-bold text-zinc-300 uppercase tracking-widest mt-1">ALUMINDO (Kontraktor &amp; Supplier)</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex space-x-6 text-sm font-semibold text-zinc-300">
+        <a href="index.html#beranda" class="hover:text-amber-400 transition">Beranda</a>
+        <a href="index.html#layanan" class="text-amber-400 transition">Layanan &amp; Produk</a>
+        <a href="index.html#pemesanan" class="hover:text-amber-400 transition">Cara Order</a>
+        <a href="index.html#kontak" class="hover:text-amber-400 transition">Kontak</a>
+      </nav>
+
+      <a id="header-wa-btn"
+         href="https://wa.me/6281283831336"
+         target="_blank"
+         class="bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-600 hover:to-amber-700 text-zinc-950 font-extrabold px-4 py-2 rounded-lg text-xs sm:text-sm flex items-center shadow-lg transition">
+        <i class="fa-brands fa-whatsapp text-lg mr-2"></i> Konsultasi Gratis
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Kategori -->
+  <section class="bg-gradient-to-b from-zinc-900 via-zinc-950 to-black text-white py-12 md:py-16 px-4 border-b border-amber-500/20">
+    <div class="max-w-7xl mx-auto">
+      <div class="mb-6 flex flex-wrap items-center justify-between gap-3">
+        <a href="index.html#layanan" class="inline-flex items-center text-xs sm:text-sm font-semibold text-amber-300 hover:text-amber-200 bg-zinc-900/80 border border-zinc-800 hover:border-amber-500/40 px-4 py-2 rounded-xl transition">
+          <i class="fa-solid fa-arrow-left mr-2"></i> Kembali ke Beranda
+        </a>
+        <div class="text-xs text-zinc-400">
+          <a href="index.html" class="hover:text-amber-400 transition">Beranda</a>
+          <span class="mx-2">/</span>
+          <span id="breadcrumb-title" class="text-amber-400 font-semibold">Katalog</span>
+        </div>
+      </div>
+
+      <div class="flex flex-col md:flex-row md:items-center gap-6">
+        <div id="hero-icon-box" class="w-16 h-16 md:w-20 md:h-20 bg-amber-500/15 text-amber-400 rounded-2xl flex items-center justify-center border border-amber-500/30 shrink-0 shadow-lg">
+          <i id="hero-icon" class="fa-solid fa-layer-group text-3xl"></i>
+        </div>
+        <div class="space-y-2 max-w-3xl">
+          <p id="hero-subtitle" class="text-xs font-extrabold text-amber-400 uppercase tracking-widest">Katalog Layanan</p>
+          <h1 id="hero-title" class="text-2xl sm:text-3xl md:text-4xl font-black text-white">Memuat Katalog...</h1>
+          <p id="hero-desc" class="text-zinc-300 text-sm md:text-base leading-relaxed"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Navigasi Semua Kategori -->
+  <section class="bg-white border-b border-zinc-200 sticky top-[72px] z-30 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 py-3">
+      <div id="category-tabs" class="flex items-center gap-2 overflow-x-auto pb-1"></div>
+    </div>
+  </section>
+
+  <!-- Daftar Produk Katalog -->
+  <main class="flex-grow py-12 md:py-16 max-w-7xl w-full mx-auto px-4">
+    <div class="flex flex-wrap items-center justify-between gap-4 mb-8">
+      <div>
+        <h2 class="text-xl md:text-2xl font-extrabold text-zinc-900">Pilihan Produk &amp; Layanan</h2>
+        <p id="product-count" class="text-sm text-zinc-500 mt-1"></p>
+      </div>
+      <a id="category-wa-btn"
+         href="https://wa.me/6281283831336"
+         target="_blank"
+         class="inline-flex items-center bg-green-600 hover:bg-green-700 text-white font-bold text-xs sm:text-sm px-5 py-2.5 rounded-xl shadow transition">
+        <i class="fa-brands fa-whatsapp text-base mr-2"></i> Tanya Kategori Ini via WA
+      </a>
+    </div>
+
+    <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8"></div>
+
+    <!-- Banner Custom Order -->
+    <div class="mt-14 bg-zinc-900 text-white rounded-3xl p-8 md:p-10 border border-amber-500/30 shadow-xl flex flex-col md:flex-row items-center justify-between gap-6">
+      <div class="space-y-2 text-center md:text-left">
+        <span class="inline-block text-xs font-extrabold text-amber-400 uppercase tracking-widest">Kebutuhan Custom / Proyek</span>
+        <h3 class="text-xl md:text-2xl font-bold">Punya Ukuran, Sketsa, atau Spesifikasi Khusus?</h3>
+        <p class="text-zinc-300 text-sm max-w-2xl">
+          Kirimkan foto lokasi, denah, atau ukuran estimasi Anda melalui WhatsApp untuk konsultasi teknis dan penawaran harga terbaik langsung dari workshop kami di Bogor.
+        </p>
+      </div>
+      <a id="custom-wa-btn"
+         href="https://wa.me/6281283831336"
+         target="_blank"
+         class="shrink-0 inline-flex items-center justify-center bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-600 hover:to-amber-700 text-zinc-950 font-extrabold px-7 py-3.5 rounded-xl shadow-lg transition">
+        <i class="fa-brands fa-whatsapp text-xl mr-2"></i> Konsultasi Custom via WA
+      </a>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-zinc-950 text-zinc-400 py-10 text-center text-xs border-t border-amber-500/20">
+    <div class="max-w-7xl mx-auto px-4 space-y-6">
+      <div class="flex flex-col items-center justify-center space-y-2">
+        <img src="logo.jpg" alt="Logo Footer" class="h-10 w-auto object-contain rounded shadow border border-amber-500/30">
+        <p class="text-amber-400 font-extrabold text-sm tracking-wider">PT KEKAR DJAYA ALUMINDO</p>
+        <p class="text-zinc-400">Kontraktor &amp; Supplier Bangunan - Jl. Sholeh Iskandar No 80, Bogor, Jawa Barat</p>
+      </div>
+
+      <div class="flex flex-wrap justify-center items-center gap-3 pt-2">
+        <a href="https://youtube.com/@muhnizarsyarief?si=kYhC1F0byvSTD_RB" target="_blank" class="w-10 h-10 bg-zinc-900 hover:bg-red-600 text-white rounded-xl flex items-center justify-center transition shadow border border-zinc-800" title="YouTube">
+          <i class="fa-brands fa-youtube text-lg"></i>
+        </a>
+        <a href="https://www.instagram.com/kekardjayaalumindo" target="_blank" class="w-10 h-10 bg-zinc-900 hover:bg-amber-500 hover:text-zinc-950 text-white rounded-xl flex items-center justify-center transition shadow border border-zinc-800" title="Instagram">
+          <i class="fa-brands fa-instagram text-lg"></i>
+        </a>
+        <a href="https://www.facebook.com/share/1DsCMbcDfX/" target="_blank" class="w-10 h-10 bg-zinc-900 hover:bg-amber-500 hover:text-zinc-950 text-white rounded-xl flex items-center justify-center transition shadow border border-zinc-800" title="Facebook">
+          <i class="fa-brands fa-facebook-f text-lg"></i>
+        </a>
+        <a href="https://www.tiktok.com/@kekardjayaalumindo" target="_blank" class="w-10 h-10 bg-zinc-900 hover:bg-amber-500 hover:text-zinc-950 text-white rounded-xl flex items-center justify-center transition shadow border border-zinc-800" title="TikTok">
+          <i class="fa-brands fa-tiktok text-lg"></i>
+        </a>
+        <a href="https://tk.tokopedia.com/ZSbPTbAkj/" target="_blank" class="px-4 py-2.5 bg-zinc-900 hover:bg-green-600 text-white font-bold text-xs rounded-xl flex items-center transition shadow border border-zinc-800">
+          <i class="fa-solid fa-bag-shopping mr-2 text-green-400"></i> Tokopedia
+        </a>
+        <a href="https://id.shp.ee/aXK7TWPg?share_channel_code=1" target="_blank" class="px-4 py-2.5 bg-zinc-900 hover:bg-orange-600 text-white font-bold text-xs rounded-xl flex items-center transition shadow border border-zinc-800">
+          <i class="fa-solid fa-cart-shopping mr-2 text-orange-400"></i> Shopee
+        </a>
+      </div>
+
+      <p class="text-zinc-600 pt-4 border-t border-zinc-900">&copy; 2026 PT Kekar Djaya Alumindo. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Floating WA Button -->
+  <a id="floating-wa-btn"
+     href="https://wa.me/6281283831336"
+     target="_blank"
+     class="fixed bottom-6 right-6 bg-green-500 hover:bg-green-600 text-white w-14 h-14 rounded-full flex items-center justify-center shadow-2xl z-50 transition transform hover:scale-110">
+    <i class="fa-brands fa-whatsapp text-3xl"></i>
+  </a>
+
+  <!-- Data & Render Script -->
+  <script src="js/katalog-data.js"></script>
+  <script>
+    (function () {
+      var data = window.KATALOG_DATA || {};
+      var config = window.KATALOG_CONFIG || { whatsappNumber: "6281283831336", companyName: "PT Kekar Djaya Alumindo" };
+      var keys = Object.keys(data);
+
+      if (keys.length === 0) {
+        document.getElementById("hero-title").textContent = "Data Katalog Belum Tersedia";
+        return;
+      }
+
+      var params = new URLSearchParams(window.location.search);
+      var requested = params.get("kategori");
+      var activeKey = (requested && data[requested]) ? requested : keys[0];
+      var kategori = data[activeKey];
+
+      function buildWaUrl() {
+        return "https://wa.me/" + config.whatsappNumber;
+      }
+
+      // Update judul halaman & hero
+      document.title = kategori.judul + " - Katalog " + config.companyName;
+      document.getElementById("breadcrumb-title").textContent = kategori.judul;
+      document.getElementById("hero-subtitle").textContent = kategori.subjudul || "Katalog Layanan";
+      document.getElementById("hero-title").textContent = kategori.judul;
+      document.getElementById("hero-desc").textContent = kategori.deskripsi;
+      document.getElementById("hero-icon").className = (kategori.icon || "fa-solid fa-layer-group") + " text-3xl";
+
+      var catWaUrl = buildWaUrl();
+      document.getElementById("category-wa-btn").href = catWaUrl;
+      document.getElementById("custom-wa-btn").href = catWaUrl;
+      document.getElementById("floating-wa-btn").href = catWaUrl;
+
+      // Render tab navigasi semua kategori
+      var tabsContainer = document.getElementById("category-tabs");
+      keys.forEach(function (key) {
+        var item = data[key];
+        var isActive = key === activeKey;
+        var link = document.createElement("a");
+        link.href = "katalog.html?kategori=" + encodeURIComponent(key);
+        link.className = isActive
+          ? "shrink-0 inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-bold bg-zinc-900 text-amber-400 border border-amber-500/40 shadow-sm"
+          : "shrink-0 inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-semibold bg-zinc-100 text-zinc-700 hover:bg-amber-50 hover:text-amber-700 border border-zinc-200 transition";
+
+        var icon = document.createElement("i");
+        icon.className = item.icon || "fa-solid fa-tag";
+        link.appendChild(icon);
+
+        var label = document.createElement("span");
+        label.textContent = item.judul;
+        link.appendChild(label);
+
+        tabsContainer.appendChild(link);
+      });
+
+      // Render kartu produk
+      var produkList = Array.isArray(kategori.produk) ? kategori.produk : [];
+      document.getElementById("product-count").textContent = "Menampilkan " + produkList.length + " item pada kategori " + kategori.judul;
+
+      var grid = document.getElementById("product-grid");
+
+      function createPlaceholder(iconClass) {
+        var box = document.createElement("div");
+        box.className = "w-full h-full flex flex-col items-center justify-center bg-gradient-to-br from-zinc-900 to-zinc-800 text-zinc-400 p-6 text-center";
+
+        var iconWrap = document.createElement("div");
+        iconWrap.className = "w-14 h-14 rounded-2xl bg-amber-500/10 border border-amber-500/30 text-amber-400 flex items-center justify-center mb-3";
+        var ic = document.createElement("i");
+        ic.className = (iconClass || "fa-solid fa-image") + " text-2xl";
+        iconWrap.appendChild(ic);
+
+        var caption = document.createElement("span");
+        caption.className = "text-xs font-semibold text-zinc-400";
+        caption.textContent = "Foto produk siap ditambahkan";
+
+        box.appendChild(iconWrap);
+        box.appendChild(caption);
+        return box;
+      }
+
+      produkList.forEach(function (prod) {
+        var card = document.createElement("article");
+        card.className = "bg-white rounded-2xl shadow-md border border-zinc-200 overflow-hidden hover:border-amber-400 hover:shadow-xl transition flex flex-col";
+
+        // Area gambar
+        var mediaWrap = document.createElement("div");
+        mediaWrap.className = "relative h-56 bg-zinc-900 overflow-hidden border-b border-zinc-200";
+
+        if (prod.gambar && prod.gambar.trim() !== "") {
+          var img = document.createElement("img");
+          img.src = prod.gambar;
+          img.alt = prod.nama;
+          img.className = "w-full h-full object-cover";
+          img.onerror = function () {
+            mediaWrap.innerHTML = "";
+            mediaWrap.appendChild(createPlaceholder(kategori.icon));
+          };
+          mediaWrap.appendChild(img);
+        } else {
+          mediaWrap.appendChild(createPlaceholder(kategori.icon));
+        }
+
+        // Badge harga
+        if (prod.harga) {
+          var badge = document.createElement("span");
+          badge.className = "absolute bottom-3 left-3 bg-zinc-950/85 backdrop-blur text-amber-400 text-xs font-bold px-3 py-1.5 rounded-lg border border-amber-500/30 shadow";
+          badge.textContent = prod.harga;
+          mediaWrap.appendChild(badge);
+        }
+
+        card.appendChild(mediaWrap);
+
+        // Konten kartu
+        var body = document.createElement("div");
+        body.className = "p-6 flex flex-col flex-grow space-y-4";
+
+        var title = document.createElement("h3");
+        title.className = "text-lg font-bold text-zinc-900 leading-snug";
+        title.textContent = prod.nama;
+        body.appendChild(title);
+
+        if (prod.deskripsi) {
+          var desc = document.createElement("p");
+          desc.className = "text-sm text-zinc-600 leading-relaxed";
+          desc.textContent = prod.deskripsi;
+          body.appendChild(desc);
+        }
+
+        if (Array.isArray(prod.spesifikasi) && prod.spesifikasi.length > 0) {
+          var ul = document.createElement("ul");
+          ul.className = "space-y-1.5 text-xs text-zinc-600 pt-1 flex-grow";
+          prod.spesifikasi.forEach(function (spec) {
+            var li = document.createElement("li");
+            li.className = "flex items-start gap-2";
+            var check = document.createElement("i");
+            check.className = "fa-solid fa-check text-amber-600 mt-0.5 shrink-0";
+            var txt = document.createElement("span");
+            txt.textContent = spec;
+            li.appendChild(check);
+            li.appendChild(txt);
+            ul.appendChild(li);
+          });
+          body.appendChild(ul);
+        } else {
+          var spacer = document.createElement("div");
+          spacer.className = "flex-grow";
+          body.appendChild(spacer);
+        }
+
+        var orderBtn = document.createElement("a");
+        orderBtn.href = buildWaUrl();
+        orderBtn.target = "_blank";
+        orderBtn.className = "mt-2 w-full inline-flex items-center justify-center bg-green-600 hover:bg-green-700 text-white font-bold text-xs sm:text-sm py-3 px-4 rounded-xl shadow transition";
+        var waIcon = document.createElement("i");
+        waIcon.className = "fa-brands fa-whatsapp text-base mr-2";
+        orderBtn.appendChild(waIcon);
+        orderBtn.appendChild(document.createTextNode("Order / Tanya via WA"));
+        body.appendChild(orderBtn);
+
+        card.appendChild(body);
+        grid.appendChild(card);
+      });
+    })();
+  </script>
+</body>
+</html>
