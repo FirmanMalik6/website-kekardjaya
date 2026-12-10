@@ -142,7 +142,7 @@ window.KATALOG_DATA = {
   },
 
   "furniture-aluminium": {
-    judul: "Furniture Aluminium",
+    judul: "Kitchen Set Aluminium",
     subjudul: "Kitchen Set & Kabinet Anti-Rayap",
     deskripsi: "Pembuatan furniture aluminium modern yang tahan air, anti-rayap, tidak lapuk, dan mudah dibersihkan dengan pilihan motif minimalis hingga serat kayu.",
     icon: "fa-solid fa-kitchen-set",
@@ -153,7 +153,7 @@ window.KATALOG_DATA = {
         harga: "Rp 2.190.000",
         deskripsi: "Kitchen set aluminium desain minimalis yang dapat disesuaikan ukuran dan tata letaknya. Tahan air, anti-rayap, bebas lapuk, dan mudah dibersihkan.",
         spesifikasi: [
-          "Material: Rangka Aluminium + Panel ACP",
+          "Rangka aluminium serta panel ACP",
           "Anti-rayap, tahan air & anti-jamur",
           "Ukuran & warna custom sesuai dapur"
         ]
@@ -175,9 +175,86 @@ window.KATALOG_DATA = {
         harga: "Rp. 2.115.000",
         deskripsi: "Kitchen set aluminium yang bergaya soft dengan warna putih elegan dan dapat disesuaikan dengan ukuran dapur Anda",
         spesifikasi: [
-          "Model japanese style",
+          "Rangka aluminium serta panel ACP",
           "Soft design",
           "Handle tersembunyi menambah kesan premium"
+        ]
+      },
+      {
+        nama: "Kitchen Set Aluminium ACP Minimalis Atas Bawah Motif Emas",
+        gambar: "images/katalog/Premium_Modern_Kitchen_Catalog_slide_429a3431.jpg",
+        harga: "Rp. 2.150.000",
+        deskripsi: "Kitchen set aluminium yang memberikan kesan mewah dengan warna emas elegan dan dapat disesuaikan dengan ukuran dapur Anda",
+        spesifikasi: [
+          "Rangka aluminium serta panel ACP",
+          "Aksen emas di sudut-sudutnya",
+          "Kuat dan tahan lama"
+        ]
+      },
+      {
+        nama: "Kitchen Set Aluminium ACP Glossy Model L Minimalis Custom",
+        gambar: "images/katalog/Modern_aluminum_kitchen_set_design_fa3f1cac.jpg",
+        harga: "Rp. 2.120.000",
+        deskripsi: "Kitchen set aluminium model L yang memberikan kesan modern dan elegan dengan warna gelap glossy dan dapat disesuaikan dengan ukuran dapur Anda.",
+        spesifikasi: [
+          "Rangka aluminium serta panel ACP",
+          "Finishing glossy yang kinclong",
+          "Desain L modern"
+        ]
+      },
+      {
+        nama: "Kitchen Set Rak Piring Bawah Aluminium Minimalis Putih ACP Custom",
+        gambar: "images/katalog/Aluminum_kitchen_set_customizati…_7dac369d.jpg",
+        harga: "Rp. 2.115.000",
+        deskripsi: "Kitchen set yang di desain untuk rak bawah dengan berkualitas yang dapat meningkatkan kemewahan dan fungsionalitas di dapur rumah Anda",
+        spesifikasi: [
+          "Rangka aluminium serta panel ACP",
+          "Ventilasi untuk sirkulasi udara",
+          "Tahan dengan air dan anti lembap"
+        ]
+      },
+      {
+        nama: "Kitchen Set Aluminium ACP Custom Motif Serat Kayu",
+        gambar: "images/katalog/Kitchen_set_design_guidelines_e2685afe.jpg",
+        harga: "Rp. 2.600.000",
+        deskripsi: "Desain dengan motif serat kayu memberikan kesan elegan dengan nuansa alam bagi dapur Anda",
+        spesifikasi: [
+          "Rangka aluminium serta panel ACP",
+          "Lemari atas dan bawah dengan serat kayu",
+          "Anti rayap dan tidak mudah lapuk"
+        ]
+      },
+      {
+        nama: "Kitchen Set Motif Marmer Minimalis ACP Custom",
+        gambar: "images/katalog/Kitchen_set_design_guidelines_1ad0a930.jpg",
+        harga: "Rp. 2.300.000",
+        deskripsi: "Desain dengan motif marmer memberikan kesan mewah dan elegan bagi dapur Anda",
+        spesifikasi: [
+          "Rangka aluminium serta panel ACP",
+          "Lemari atas dan bawah dengan motif marmer",
+          "Anti rayap dan tidak mudah lapuk"
+        ]
+      },
+      {
+        nama: "Kitchen Set Aluminium ACP Krem Cream Minimalis Custom Atas Bawah dengan LED",
+        gambar: "images/katalog/Luxury_modern_kitchen_interior_d…_18e8159e.jpg",
+        harga: "Rp. 2.115.000",
+        deskripsi: "Kitchen set aluminium dengan desain minimalis yang dilengkapi dengan lampu LED, memberikan kesan mewah dan elegan bagi dapur Anda",
+        spesifikasi: [
+          "Rangka aluminium serta panel ACP",
+          "Lampu LED strip di bagian bawah lemari atas",
+          "Dapat menyinari di kegelapan"
+        ]
+      },
+      {
+        nama: "Kitchen Set Atas Aluminium ACP Custom Anti Rayap & Air",
+        gambar: "images/katalog/Architectural_interior_kitchen_c…_d99ed547.jpg",
+        harga: "Rp. 2.105.000",
+        deskripsi: "Kitchen set rak atas yang didesain untuk meningkatkan fungsionalitas dan estetika dapur Anda.",
+        spesifikasi: [
+          "Rangka aluminium serta panel ACP",
+          "Desain minimalis",
+          "Pilihan warna beragam"
         ]
       }
     ]
