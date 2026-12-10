@@ -141,7 +141,7 @@ window.KATALOG_DATA = {
     ]
   },
 
-  "furniture-aluminium": {
+  "kitchen-set-aluminium": {
     judul: "Kitchen Set Aluminium",
     subjudul: "Kitchen Set & Kabinet Anti-Rayap",
     deskripsi: "Pembuatan furniture aluminium modern yang tahan air, anti-rayap, tidak lapuk, dan mudah dibersihkan dengan pilihan motif minimalis hingga serat kayu.",
