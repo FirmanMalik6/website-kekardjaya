@@ -16,85 +16,95 @@ window.KATALOG_CONFIG = {
 
 window.KATALOG_DATA = {
   "kusen-aluminium": {
-    judul: "Kusen Aluminium",
-    subjudul: "Pintu, Jendela & Kusen Standar",
-    deskripsi: "Pembuatan dan pemasangan kusen, pintu, serta jendela aluminium standar berbagai merek (Alexindo, YKK, Dacon, Alcomexindo) dan pilihan warna modern.",
+    judul: "Jendela & Kusen Aluminium",
+    subjudul: "Pintu, Jendela Standar & Bentuk Custom",
+    deskripsi: "Pembuatan dan pemasangan jendela, pintu, serta kusen aluminium standar maupun bentuk lengkung dan bulat. Tersedia berbagai merek dan pilihan warna.",
     icon: "fa-solid fa-door-closed",
+    labelPoin: "Ukuran & Opsi",
     produk: [
       {
-        nama: "Kusen Aluminium 3 Inch & 4 Inch",
-        gambar: "",
-        harga: "Hubungi untuk Harga",
-        deskripsi: "Kusen aluminium presisi, anti-rayap, tahan cuaca, cocok untuk rumah tinggal, ruko, dan gedung perkantoran.",
-        spesifikasi: [
-          "Pilihan Profil: 3 Inch & 4 Inch",
-          "Merek: Alexindo / YKK / Dacon",
-          "Warna: Hitam, Putih, Coklat, Silver"
-        ]
+        nama: "Jendela Kaca Modern Buka Samping & Jungkit",
+        gambar: "images/katalog/WhatsApp Image 2026-11-22 at 6.09.35 PM.jpeg",
+        harga: "Rp1.750.000",
+        deskripsi: "Jendela aluminium hitam berdesain minimalis yang memadukan bukaan samping (casement) dan jendela jungkit (awning) untuk pencahayaan alami serta sirkulasi udara yang optimal di hunian modern.",
+        ukuranOpsi: ["Ukuran default: 120 x 150 cm", "Ukuran custom tersedia"]
       },
       {
-        nama: "Pintu Aluminium Swing / Sliding",
-        gambar: "",
-        harga: "Hubungi untuk Harga",
-        deskripsi: "Pintu aluminium lengkap dengan kaca bening, es, atau riben serta aksesori handle dan kunci berkualitas.",
-        spesifikasi: [
-          "Model: Swing Single/Double & Sliding",
-          "Opsi Kaca: 5mm / 6mm / 8mm",
-          "Finishing: Powder Coating / Anodized"
-        ]
+        nama: "Jendela Swing Ganda Putih Minimalis",
+        gambar: "images/katalog/WhatsApp_Image_2026-11-22_at_2.36.26_fe78984e.jpg",
+        harga: "Rp1.100.000",
+        deskripsi: "Jendela dua daun berbingkai putih dengan bukaan lebar untuk pencahayaan maksimal dan sirkulasi udara yang segar.",
+        ukuranOpsi: ["Ukuran default: 100 x 120 cm", "Ukuran custom tersedia"]
       },
       {
-        nama: "Jendela Casement & Sliding Aluminium",
-        gambar: "",
-        harga: "Hubungi untuk Harga",
-        deskripsi: "Jendela aluminium kedap suara dan tahan bocor dengan engsel casement atau rel sliding halus.",
-        spesifikasi: [
-          "Model: Casement, Jungkit, Sliding",
-          "Sealant: Weatherproof Silicone",
-          "Ukuran: Custom sesuai lokasi"
-        ]
-      }
-    ]
-  },
-
-  "kusen-lengkung-bulat": {
-    judul: "Kusen Lengkung & Bulat",
-    subjudul: "Spesialisasi Arsitektur Lengkung Presisi",
-    deskripsi: "Spesialisasi pengerjaan kusen aluminium bentuk lengkung setengah lingkaran, lengkung gaya Eropa, dan jendela bulat utuh dengan tekukan mulus tanpa patahan.",
-    icon: "fa-solid fa-circle-notch",
-    produk: [
-      {
-        nama: "Kusen Lengkung Setengah Lingkaran (Arch)",
-        gambar: "",
-        harga: "Hubungi untuk Harga",
-        deskripsi: "Kusen lengkung simetris untuk pintu utama, jendela klasik, atau bukaan fasad bergaya Eropa/Mediterania.",
-        spesifikasi: [
-          "Radius: Custom sesuai gambar kerja",
-          "Profil: 3 Inch / 4 Inch",
-          "Pengerjaan: Bending presisi rapi"
-        ]
+        nama: "Jendela Swing Kisi-Kisi Hitam",
+        gambar: "images/katalog/WhatsApp_Image_2026-11-22_at_2.36.26_38fde8b2.jpg",
+        harga: "Rp550.000",
+        deskripsi: "Jendela satu daun berbingkai hitam dengan aksen kisi-kisi klasik yang menghadirkan sentuhan industrial elegan pada ruangan.",
+        ukuranOpsi: ["Ukuran default: 50 x 100 cm", "Ukuran custom tersedia"]
       },
       {
-        nama: "Jendela Aluminium Bulat Utuh",
-        gambar: "",
-        harga: "Hubungi untuk Harga",
-        deskripsi: "Jendela model lingkaran penuh untuk aksen fasad rumah, masjid, atau bangunan komersial.",
-        spesifikasi: [
-          "Model: Kaca mati / bukaan pivot",
-          "Diameter: Custom sesuai kebutuhan",
-          "Warna: Hitam, Putih, Coklat, Urat Kayu"
-        ]
+        nama: "Jendela Jungkit Ganda Kisi-Kisi Hitam",
+        gambar: "images/katalog/WhatsApp_Image_2026-11-22_at_3.43.01_ddaf7e52.jpg",
+        harga: "Rp1.250.000",
+        deskripsi: "Jendela dua daun model jungkit berbingkai hitam dengan aksen kisi-kisi untuk sirkulasi udara yang aman dan tampilan industrial modern.",
+        ukuranOpsi: ["Ukuran default: 120 x 120 cm", "Ukuran custom tersedia"]
       },
       {
-        nama: "Pintu Lengkung Kaca Aluminium",
-        gambar: "",
-        harga: "Hubungi untuk Harga",
-        deskripsi: "Kombinasi pintu swing/double door dengan bagian atas melengkung yang elegan dan kokoh.",
-        spesifikasi: [
-          "Material: Aluminium tebal + Kaca Tempered",
-          "Aksesori: Engsel heavy duty",
-          "Survei lokasi tersedia (Jabodetabek)"
-        ]
+        nama: "Jendela Geser Putih Kisi-Kisi Klasik",
+        gambar: "images/katalog/WhatsApp_Image_2026-11-22_at_2.36.32_a0a18bf4.jpg",
+        harga: "Rp1.500.000",
+        deskripsi: "Jendela geser dua daun berbingkai putih dengan desain kisi-kisi klasik yang praktis, hemat ruang, dan menghadirkan pencahayaan alami.",
+        ukuranOpsi: ["Ukuran default: 100 x 150 cm", "Ukuran custom tersedia"]
+      },
+      {
+        nama: "Jendela Jungkit Horizontal Hitam",
+        gambar: "images/katalog/WhatsApp_Image_2026-11-22_at_2.36.26_1982368c.jpg",
+        harga: "Rp290.000",
+        deskripsi: "Jendela jungkit horizontal berbingkai hitam yang ringkas dan modern, ideal untuk ventilasi optimal di area kamar mandi, dapur, atau ruang atas.",
+        ukuranOpsi: ["Ukuran default: 40 x 60 cm", "Ukuran custom tersedia"]
+      },
+      {
+        nama: "Jendela Jungkit Kisi-Kisi Coklat",
+        gambar: "images/katalog/WhatsApp_Image_2026-11-22_at_2.57.19_986dd2c5.jpg",
+        harga: "Rp550.000",
+        deskripsi: "Jendela jungkit satu daun berwarna bronze dengan aksen kisi-kisi yang menghadirkan kesan hangat, elegan, serta sirkulasi udara yang aman.",
+        ukuranOpsi: ["Ukuran default: 100 x 50 cm", "Ukuran custom tersedia"]
+      },
+      {
+        nama: "Jendela Jungkit Vertikal Hitam Minimalis",
+        gambar: "images/katalog/image.png_2e4872eb.jpg",
+        harga: "Rp400.000",
+        deskripsi: "Jendela jungkit satu daun berbingkai hitam dengan kaca bening tanpa sekat, menghadirkan tampilan bersih dan pencahayaan maksimal.",
+        ukuranOpsi: ["Ukuran default: 50 x 80 cm", "Ukuran custom tersedia"]
+      },
+      {
+        nama: "Jendela Geser Putih Minimalis",
+        gambar: "images/katalog/WhatsApp_Image_2026-11-22_at_2.36.32_5613d048.jpg",
+        harga: "Rp850.000",
+        deskripsi: "Jendela geser horizontal berbingkai putih dengan kaca bening tanpa sekat, menghadirkan tampilan bersih, modern, dan pencahayaan alami maksimal.",
+        ukuranOpsi: ["Ukuran default: 60 x 100 cm", "Ukuran custom tersedia"]
+      },
+      {
+        nama: "Jendela Swing Hitam Minimalis",
+        gambar: "images/katalog/WhatsApp_Image_2026-11-22_at_2.36.31_4abf5582.jpg",
+        harga: "Rp400.000",
+        deskripsi: "Jendela satu daun buka samping berbingkai hitam dengan kaca bening polos, cocok untuk memaksimalkan sirkulasi udara dan pencahayaan ruangan.",
+        ukuranOpsi: ["Ukuran default: 40 x 80 cm", "Ukuran custom tersedia"]
+      },
+      {
+        nama: "Jendela Geser Hitam Lis Klasik",
+        gambar: "images/katalog/WhatsApp_Image_2026-11-22_at_2.36.30_b3c29c1f.jpg",
+        harga: "Rp950.000",
+        deskripsi: "Perpaduan jendela geser berbingkai hitam modern dengan lis ornamen klasik putih yang menghadirkan kesan mewah dan fungsional.",
+        ukuranOpsi: ["Ukuran default: 100 x 100 cm", "Ukuran custom tersedia"]
+      },
+      {
+        nama: "Jendela Swing & Kaca Mati Hitam Minimalis",
+        gambar: "images/katalog/WhatsApp_Image_2026-11-22_at_2.36.31_e07dba1e.jpg",
+        harga: "Rp750.000",
+        deskripsi: "Jendela tinggi berbingkai hitam yang memadukan bukaan samping di bagian atas dan kaca mati di bagian bawah untuk pencahayaan maksimal.",
+        ukuranOpsi: ["Ukuran default: 60 x 150 cm", "Ukuran custom tersedia"]
       }
     ]
   },

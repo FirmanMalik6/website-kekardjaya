@@ -345,10 +345,16 @@
           body.appendChild(desc);
         }
 
-        if (Array.isArray(prod.spesifikasi) && prod.spesifikasi.length > 0) {
+        var detailItems = prod.ukuranOpsi || prod.spesifikasi;
+        if (Array.isArray(detailItems) && detailItems.length > 0) {
+          var detailsLabel = document.createElement("h4");
+          detailsLabel.className = "text-xs font-bold uppercase tracking-wide text-zinc-500";
+          detailsLabel.textContent = kategori.labelPoin || "Spesifikasi";
+          body.appendChild(detailsLabel);
+
           var ul = document.createElement("ul");
           ul.className = "space-y-1.5 text-xs text-zinc-600 pt-1 flex-grow";
-          prod.spesifikasi.forEach(function (spec) {
+          detailItems.forEach(function (spec) {
             var li = document.createElement("li");
             li.className = "flex items-start gap-2";
             var check = document.createElement("i");
