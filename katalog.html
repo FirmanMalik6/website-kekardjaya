@@ -11,7 +11,9 @@
   <!-- Google Fonts: Rethink Sans & IBM Plex Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Rethink+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Rethink+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
 
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -76,6 +78,7 @@
     }
 
     @media (prefers-reduced-motion: reduce) {
+
       body,
       body.page-enter,
       body.page-leaving,
@@ -119,7 +122,8 @@
 <body class="font-sans antialiased flex flex-col min-h-screen overflow-x-hidden">
 
   <!-- Top Announcement Bar -->
-  <div class="bg-inktop text-[#bfc5c1] font-mono text-[10px] sm:text-[11px] uppercase tracking-[0.08em] py-2.5 px-4 border-b hairline-dark">
+  <div
+    class="bg-inktop text-[#bfc5c1] font-mono text-[10px] sm:text-[11px] uppercase tracking-[0.08em] py-2.5 px-4 border-b hairline-dark">
     <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-2">
       <div class="flex flex-wrap items-center gap-x-5 gap-y-1">
         <span class="inline-flex items-center gap-2 text-white">
@@ -163,19 +167,23 @@
   <header class="bg-ink sticky top-0 z-40 border-b hairline-dark">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 h-20 flex justify-between items-center gap-4">
       <a href="index.html" class="flex items-center gap-3 shrink-0">
-        <div class="w-11 h-11 bg-[#111715] border hairline-dark flex items-center justify-center overflow-hidden shrink-0">
+        <div
+          class="w-11 h-11 bg-[#111715] border hairline-dark flex items-center justify-center overflow-hidden shrink-0">
           <img src="logo.jpg" alt="Logo PT Kekar Djaya Alumindo" class="w-full h-full object-contain"
             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-          <span style="display:none" class="w-full h-full items-center justify-center font-mono text-[11px] font-medium text-kuning tracking-wider">KDA</span>
+          <span style="display:none"
+            class="w-full h-full items-center justify-center font-mono text-[11px] font-medium text-kuning tracking-wider">KDA</span>
         </div>
         <div class="leading-none">
-          <span class="block text-sm sm:text-base font-semibold text-white tracking-[-0.02em]">PT Kekar Djaya Alumindo</span>
-          <span class="block font-mono text-[10px] text-[#bfc5c1] uppercase tracking-[0.08em] mt-1">Kontraktor &amp; Supplier</span>
+          <span class="block text-sm sm:text-base font-semibold text-white tracking-[-0.02em]">PT Kekar Djaya
+            Alumindo</span>
+          <span class="block font-mono text-[10px] text-[#bfc5c1] uppercase tracking-[0.08em] mt-1">Kontraktor &amp;
+            Supplier</span>
         </div>
       </a>
 
       <nav class="hidden lg:flex items-center gap-7 font-mono text-[12px] uppercase tracking-[0.06em] text-[#bfc5c1]">
-        <a href="index.html#profil" class="hover:text-white transition-colors">Profil</a>
+        <a href="index.html#profil" class="hover:text-white transition-colors">Beranda</a>
         <a href="index.html#layanan" class="text-kuning transition-colors">Katalog</a>
         <a href="index.html#keunggulan" class="hover:text-white transition-colors">Keunggulan</a>
         <a href="index.html#pemesanan" class="hover:text-white transition-colors">Cara Order</a>
@@ -197,10 +205,12 @@
 
     <!-- Mobile Nav Drawer -->
     <div id="mobile-menu" class="hidden lg:hidden bg-inktop border-t hairline-dark">
-      <nav class="max-w-7xl mx-auto px-4 py-4 flex flex-col font-mono text-xs uppercase tracking-[0.08em] text-[#bfc5c1]">
+      <nav
+        class="max-w-7xl mx-auto px-4 py-4 flex flex-col font-mono text-xs uppercase tracking-[0.08em] text-[#bfc5c1]">
         <a href="index.html#profil" class="py-3 border-b hairline-dark hover:text-kuning">01 / Profil Perusahaan</a>
         <a href="index.html#layanan" class="py-3 border-b hairline-dark hover:text-kuning">02 / Katalog Produk</a>
-        <a href="index.html#keunggulan" class="py-3 border-b hairline-dark hover:text-kuning">03 / Keunggulan &amp; Proses</a>
+        <a href="index.html#keunggulan" class="py-3 border-b hairline-dark hover:text-kuning">03 / Keunggulan &amp;
+          Proses</a>
         <a href="index.html#pemesanan" class="py-3 border-b hairline-dark hover:text-kuning">04 / Cara Order</a>
         <a href="index.html#faq" class="py-3 border-b hairline-dark hover:text-kuning">05 / FAQ</a>
         <a href="index.html#kontak" class="py-3 border-b hairline-dark hover:text-kuning">06 / Lokasi &amp; Kontak</a>
@@ -261,8 +271,10 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 py-12 md:py-16">
       <div id="catalog-header" class="flex flex-wrap items-end justify-between gap-4 pb-6 mb-6 border-b hairline-light">
         <div>
-          <p id="catalog-eyebrow" class="font-mono text-[11px] uppercase tracking-[0.1em] text-biru mb-1.5">— Daftar Produk</p>
-          <h2 id="catalog-heading" class="text-2xl sm:text-3xl font-medium track-h2 text-ink">Pilihan Produk &amp; Layanan</h2>
+          <p id="catalog-eyebrow" class="font-mono text-[11px] uppercase tracking-[0.1em] text-biru mb-1.5">— Daftar
+            Produk</p>
+          <h2 id="catalog-heading" class="text-2xl sm:text-3xl font-medium track-h2 text-ink">Pilihan Produk &amp;
+            Layanan</h2>
         </div>
         <p id="product-count" class="font-mono text-[11px] uppercase tracking-[0.08em] text-ink/65"></p>
       </div>
@@ -282,7 +294,8 @@
 
   <!-- Final CTA Kuning (#ffbb0f) -->
   <section class="bg-kuning text-ink relative overflow-hidden">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-16 md:py-20 relative z-10 flex flex-col md:flex-row md:items-end justify-between gap-8">
+    <div
+      class="max-w-7xl mx-auto px-4 sm:px-6 py-16 md:py-20 relative z-10 flex flex-col md:flex-row md:items-end justify-between gap-8">
       <div class="space-y-3 max-w-2xl">
         <p class="font-mono text-[11px] uppercase tracking-[0.1em] text-ink/75">
           <span class="mr-2">—</span>Kebutuhan Custom / Proyek
@@ -292,7 +305,8 @@
           <span class="block text-biru">spesifikasi khusus?</span>
         </h3>
         <p class="text-sm sm:text-base text-ink/80 leading-relaxed">
-          Kirimkan foto lokasi, denah, atau ukuran estimasi Anda melalui WhatsApp untuk konsultasi teknis dan penawaran langsung dari workshop kami di Bogor.
+          Kirimkan foto lokasi, denah, atau ukuran estimasi Anda melalui WhatsApp untuk konsultasi teknis dan penawaran
+          langsung dari workshop kami di Bogor.
         </p>
       </div>
       <a id="custom-wa-btn" href="https://wa.me/6281283831336" target="_blank" rel="noopener"
@@ -308,31 +322,38 @@
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b hairline-dark">
         <div class="sm:col-span-2 lg:col-span-4 space-y-5">
           <div class="flex items-center gap-3">
-            <div class="w-10 h-10 bg-[#111715] border hairline-dark flex items-center justify-center overflow-hidden shrink-0">
+            <div
+              class="w-10 h-10 bg-[#111715] border hairline-dark flex items-center justify-center overflow-hidden shrink-0">
               <img src="logo.jpg" alt="Logo Footer" class="w-full h-full object-contain"
                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-              <span style="display:none" class="w-full h-full items-center justify-center font-mono text-[10px] font-medium text-kuning">KDA</span>
+              <span style="display:none"
+                class="w-full h-full items-center justify-center font-mono text-[10px] font-medium text-kuning">KDA</span>
             </div>
             <span class="text-white font-semibold text-base tracking-[-0.02em]">PT Kekar Djaya Alumindo</span>
           </div>
           <p class="text-xs leading-relaxed text-[#bfc5c1] max-w-xs">
-            Kontraktor &amp; supplier bangunan spesialis kusen aluminium, jendela bulat, kitchen set aluminium ACP, dan jendela lengkung di Bogor, Jawa Barat.
+            Kontraktor &amp; supplier bangunan spesialis kusen aluminium, jendela bulat, kitchen set aluminium ACP, dan
+            jendela lengkung di Bogor, Jawa Barat.
           </p>
           <div class="flex items-center gap-2 pt-1">
             <a href="https://youtube.com/@muhnizarsyarief?si=kYhC1F0byvSTD_RB" target="_blank" rel="noopener"
-              class="w-9 h-9 border hairline-dark hover:border-[#FF0000] hover:text-[#FF0000] flex items-center justify-center text-sm transition-colors" title="YouTube" aria-label="YouTube">
+              class="w-9 h-9 border hairline-dark hover:border-[#FF0000] hover:text-[#FF0000] flex items-center justify-center text-sm transition-colors"
+              title="YouTube" aria-label="YouTube">
               <i class="fa-brands fa-youtube"></i>
             </a>
             <a href="https://www.instagram.com/kekardjayaalumindo" target="_blank" rel="noopener"
-              class="w-9 h-9 border hairline-dark hover:border-[#E4405F] hover:text-[#E4405F] flex items-center justify-center text-sm transition-colors" title="Instagram" aria-label="Instagram">
+              class="w-9 h-9 border hairline-dark hover:border-[#E4405F] hover:text-[#E4405F] flex items-center justify-center text-sm transition-colors"
+              title="Instagram" aria-label="Instagram">
               <i class="fa-brands fa-instagram"></i>
             </a>
             <a href="https://www.facebook.com/share/1DsCMbcDfX/" target="_blank" rel="noopener"
-              class="w-9 h-9 border hairline-dark hover:border-[#1877F2] hover:text-[#1877F2] flex items-center justify-center text-sm transition-colors" title="Facebook" aria-label="Facebook">
+              class="w-9 h-9 border hairline-dark hover:border-[#1877F2] hover:text-[#1877F2] flex items-center justify-center text-sm transition-colors"
+              title="Facebook" aria-label="Facebook">
               <i class="fa-brands fa-facebook-f"></i>
             </a>
             <a href="https://www.tiktok.com/@kekardjayaalumindo" target="_blank" rel="noopener"
-              class="w-9 h-9 border hairline-dark hover:border-[#00F2EA] hover:text-[#00F2EA] flex items-center justify-center text-sm transition-colors" title="TikTok" aria-label="TikTok">
+              class="w-9 h-9 border hairline-dark hover:border-[#00F2EA] hover:text-[#00F2EA] flex items-center justify-center text-sm transition-colors"
+              title="TikTok" aria-label="TikTok">
               <i class="fa-brands fa-tiktok"></i>
             </a>
           </div>
@@ -341,11 +362,16 @@
         <div class="lg:col-span-2 space-y-3">
           <h4 class="font-mono text-[11px] uppercase tracking-[0.1em] text-white/60">Katalog</h4>
           <ul class="space-y-2.5 text-xs">
-            <li><a href="katalog.html?kategori=kusen-aluminium" class="hover:text-kuning transition-colors">Jendela &amp; Kusen Aluminium</a></li>
-            <li><a href="katalog.html?kategori=jendela-bulat" class="hover:text-kuning transition-colors">Jendela Bulat</a></li>
-            <li><a href="katalog.html?kategori=kitchen-set-aluminium" class="hover:text-kuning transition-colors">Kitchen Set Aluminium</a></li>
-            <li><a href="katalog.html?kategori=jendela-lengkung" class="hover:text-kuning transition-colors">Jendela Lengkung</a></li>
-            <li><a href="katalog.html?kategori=partisi-kaca" class="hover:text-kuning transition-colors">Partisi Kaca / Tempered</a></li>
+            <li><a href="katalog.html?kategori=kusen-aluminium" class="hover:text-kuning transition-colors">Jendela
+                &amp; Kusen Aluminium</a></li>
+            <li><a href="katalog.html?kategori=jendela-bulat" class="hover:text-kuning transition-colors">Jendela
+                Bulat</a></li>
+            <li><a href="katalog.html?kategori=kitchen-set-aluminium"
+                class="hover:text-kuning transition-colors">Kitchen Set Aluminium</a></li>
+            <li><a href="katalog.html?kategori=jendela-lengkung" class="hover:text-kuning transition-colors">Jendela
+                Lengkung</a></li>
+            <li><a href="katalog.html?kategori=partisi-kaca" class="hover:text-kuning transition-colors">Partisi Kaca /
+                Tempered</a></li>
           </ul>
         </div>
 
@@ -354,7 +380,8 @@
           <ul class="space-y-2.5 text-xs">
             <li><a href="index.html#profil" class="hover:text-kuning transition-colors">Profil Perusahaan</a></li>
             <li><a href="index.html#layanan" class="hover:text-kuning transition-colors">Katalog Produk</a></li>
-            <li><a href="index.html#keunggulan" class="hover:text-kuning transition-colors">Keunggulan &amp; Proses</a></li>
+            <li><a href="index.html#keunggulan" class="hover:text-kuning transition-colors">Keunggulan &amp; Proses</a>
+            </li>
             <li><a href="index.html#pemesanan" class="hover:text-kuning transition-colors">Cara Order</a></li>
             <li><a href="index.html#faq" class="hover:text-kuning transition-colors">FAQ</a></li>
           </ul>
@@ -363,22 +390,26 @@
         <div class="lg:col-span-2 space-y-3">
           <h4 class="font-mono text-[11px] uppercase tracking-[0.1em] text-white/60">Marketplace</h4>
           <ul class="space-y-2.5 text-xs">
-            <li><a href="https://tk.tokopedia.com/ZSbPTbAkj/" target="_blank" rel="noopener" class="hover:text-[#03AC0E] transition-colors">Tokopedia ↗</a></li>
-            <li><a href="https://id.shp.ee/aXK7TWPg?share_channel_code=1" target="_blank" rel="noopener" class="hover:text-[#EE4D2D] transition-colors">Shopee ↗</a></li>
+            <li><a href="https://tk.tokopedia.com/ZSbPTbAkj/" target="_blank" rel="noopener"
+                class="hover:text-[#03AC0E] transition-colors">Tokopedia ↗</a></li>
+            <li><a href="https://id.shp.ee/aXK7TWPg?share_channel_code=1" target="_blank" rel="noopener"
+                class="hover:text-[#EE4D2D] transition-colors">Shopee ↗</a></li>
           </ul>
         </div>
 
         <div class="lg:col-span-2 space-y-3">
           <h4 class="font-mono text-[11px] uppercase tracking-[0.1em] text-white/60">Kontak</h4>
           <div class="space-y-2.5 text-xs leading-relaxed">
-            <a href="https://wa.me/6281283831336" target="_blank" rel="noopener" class="block text-white hover:text-kuning transition-colors">0812-8383-1336</a>
+            <a href="https://wa.me/6281283831336" target="_blank" rel="noopener"
+              class="block text-white hover:text-kuning transition-colors">0812-8383-1336</a>
             <p>Senin - Sabtu: 08.00 - 17.00 WIB</p>
             <p>Jl. Sholeh Iskandar No 80, Kayu Manis, Tanah Sereal, Kota Bogor 16169</p>
           </div>
         </div>
       </div>
 
-      <div class="pt-6 flex flex-wrap items-center justify-between gap-4 font-mono text-[10px] uppercase tracking-[0.06em] text-[#bfc5c1]/70">
+      <div
+        class="pt-6 flex flex-wrap items-center justify-between gap-4 font-mono text-[10px] uppercase tracking-[0.06em] text-[#bfc5c1]/70">
         <p>&copy; 2026 PT Kekar Djaya Alumindo. All rights reserved.</p>
         <p>Bogor, Jawa Barat</p>
       </div>

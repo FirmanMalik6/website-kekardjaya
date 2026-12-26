@@ -1,7 +1,7 @@
 /**
  * DATA KATALOG PRODUK & LAYANAN - PT KEKAR DJAYA ALUMINDO
  * ========================================================
- * Kategori aktif (5 kategori):
+ * Kategori aktif (5 kategori)
  * 1. kusen-aluminium        -> Jendela & Kusen Aluminium (12 produk)
  * 2. jendela-bulat          -> Jendela Bulat (3 item siap diisi)
  * 3. kitchen-set-aluminium  -> Kitchen Set Aluminium (10 produk)
