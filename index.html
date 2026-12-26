@@ -4,12 +4,40 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>PT KEKAR DJAYA ALUMINDO - Kontraktor & Supplier Bangunan Bogor</title>
+  <title>PT KEKAR DJAYA ALUMINDO — Kontraktor &amp; Supplier Aluminium Bogor</title>
   <meta name="description"
-    content="PT KEKAR DJAYA ALUMINDO: Kontraktor & Supplier Kusen Aluminium Lengkung, Furniture, Partisi Kaca, Baja Ringan, Plafon, Besi Tempa, Stainless, Renovasi & Jasa Bongkar Gedung.">
+    content="PT KEKAR DJAYA ALUMINDO: Kontraktor &amp; Supplier Jendela &amp; Kusen Aluminium, Jendela Bulat, Kitchen Set Aluminium ACP, dan Jendela Lengkung di Bogor.">
+
+  <!-- Google Fonts: Rethink Sans & IBM Plex Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Rethink+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
 
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Rethink Sans"', 'system-ui', 'sans-serif'],
+            mono: ['"IBM Plex Mono"', 'ui-monospace', 'monospace']
+          },
+          colors: {
+            ink: '#070b0a',
+            inktop: '#050707',
+            paper: '#eeeee8',
+            paperalt: '#e3e4dc',
+            kuning: '#ffbb0f',
+            biru: '#2391FF'
+          }
+        }
+      }
+    };
+  </script>
+
   <!-- FontAwesome Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
@@ -17,470 +45,953 @@
     html {
       scroll-behavior: smooth;
     }
+
+    body {
+      background-color: #eeeee8;
+      color: #070b0a;
+    }
+
+    .hairline-dark {
+      border-color: rgba(255, 255, 255, 0.16);
+    }
+
+    .hairline-light {
+      border-color: rgba(7, 11, 10, 0.22);
+    }
+
+    .blueprint-grid {
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.06) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+      background-size: 32px 32px;
+    }
+
+    .track-h1 {
+      letter-spacing: -0.045em;
+    }
+
+    .track-h2 {
+      letter-spacing: -0.04em;
+    }
+
+    .track-h3 {
+      letter-spacing: -0.025em;
+    }
   </style>
 </head>
 
-<body class="bg-zinc-100 text-zinc-800 font-sans antialiased">
+<body class="font-sans antialiased overflow-x-hidden">
 
-  <!-- Top Bar Contact & Social Media -->
-  <div class="bg-zinc-950 text-zinc-300 text-xs py-2 px-4 border-b border-zinc-800">
+  <!-- Top Announcement Bar -->
+  <div
+    class="bg-inktop text-[#bfc5c1] font-mono text-[10px] sm:text-[11px] uppercase tracking-[0.08em] py-2.5 px-4 border-b hairline-dark">
     <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-2">
-      <!-- Info Kontak -->
-      <div class="flex flex-wrap items-center space-x-4">
-        <span class="hidden sm:inline"><i class="fa-solid fa-location-dot text-amber-400 mr-1.5"></i>Jl. Sholeh Iskandar
-          No 80, Kayu Manis, Bogor</span>
-        <span><i class="fa-solid fa-clock text-amber-400 mr-1.5"></i>Senin - Sabtu: 08.00 - 17.00 WIB</span>
+      <div class="flex flex-wrap items-center gap-x-5 gap-y-1">
+        <span class="inline-flex items-center gap-2 text-white">
+          <span class="w-1.5 h-1.5 rounded-full bg-kuning animate-pulse shrink-0"></span>
+          Senin - Sabtu: 08.00 - 17.00 WIB
+        </span>
+        <span class="hidden md:inline text-[#bfc5c1]">Jl. Sholeh Iskandar No 80, Kayu Manis, Bogor</span>
       </div>
 
-      <!-- Link Medsos & Marketplace Top Bar -->
-      <div class="flex items-center space-x-3 text-sm">
-        <span class="text-xs text-zinc-400 hidden md:inline">Ikuti Kami:</span>
-        <a href="https://youtube.com/@muhnizarsyarief?si=kYhC1F0byvSTD_RB" target="_blank"
-          class="hover:text-red-500 transition" title="YouTube">
-          <i class="fa-brands fa-youtube"></i>
-        </a>
-        <a href="https://www.instagram.com/kekardjayaalumindo" target="_blank" class="hover:text-amber-400 transition"
-          title="Instagram">
-          <i class="fa-brands fa-instagram"></i>
-        </a>
-        <a href="https://www.facebook.com/share/1DsCMbcDfX/" target="_blank" class="hover:text-amber-400 transition"
-          title="Facebook">
-          <i class="fa-brands fa-facebook"></i>
-        </a>
-        <a href="https://www.tiktok.com/@kekardjayaalumindo" target="_blank" class="hover:text-white transition"
-          title="TikTok">
-          <i class="fa-brands fa-tiktok"></i>
-        </a>
-        <a href="https://tk.tokopedia.com/ZSbPTbAkj/" target="_blank"
-          class="bg-green-600 hover:bg-green-700 text-white font-bold text-[10px] px-2 py-0.5 rounded transition"
-          title="Tokopedia">
-          Tokopedia
-        </a>
-        <a href="https://id.shp.ee/aXK7TWPg?share_channel_code=1" target="_blank"
-          class="bg-orange-600 hover:bg-orange-700 text-white font-bold text-[10px] px-2 py-0.5 rounded transition"
-          title="Shopee">
-          Shopee
-        </a>
+      <div class="flex items-center gap-4">
+        <div class="hidden sm:flex items-center gap-3 text-xs">
+          <a href="https://youtube.com/@muhnizarsyarief?si=kYhC1F0byvSTD_RB" target="_blank" rel="noopener"
+            class="hover:text-[#FF0000] transition-colors" title="YouTube" aria-label="YouTube">
+            <i class="fa-brands fa-youtube"></i>
+          </a>
+          <a href="https://www.instagram.com/kekardjayaalumindo" target="_blank" rel="noopener"
+            class="hover:text-[#E4405F] transition-colors" title="Instagram" aria-label="Instagram">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+          <a href="https://www.facebook.com/share/1DsCMbcDfX/" target="_blank" rel="noopener"
+            class="hover:text-[#1877F2] transition-colors" title="Facebook" aria-label="Facebook">
+            <i class="fa-brands fa-facebook-f"></i>
+          </a>
+          <a href="https://www.tiktok.com/@kekardjayaalumindo" target="_blank" rel="noopener"
+            class="hover:text-[#00F2EA] transition-colors" title="TikTok" aria-label="TikTok">
+            <i class="fa-brands fa-tiktok"></i>
+          </a>
+        </div>
+        <span class="hidden sm:inline text-white/20">|</span>
+        <div class="flex items-center gap-3">
+          <a href="https://tk.tokopedia.com/ZSbPTbAkj/" target="_blank" rel="noopener"
+            class="hover:text-[#03AC0E] transition-colors">Tokopedia ↗</a>
+          <a href="https://id.shp.ee/aXK7TWPg?share_channel_code=1" target="_blank" rel="noopener"
+            class="hover:text-[#EE4D2D] transition-colors">Shopee ↗</a>
+        </div>
       </div>
     </div>
   </div>
 
-  <!-- Header / Nav -->
-  <header class="bg-zinc-900 shadow-xl sticky top-0 z-40 border-b border-zinc-800">
-    <div class="max-w-7xl mx-auto px-4 py-3 flex justify-between items-center">
-      <!-- Logo Perusahaan -->
-      <a href="#" class="flex items-center space-x-3">
-        <img src="logo.jpg" alt="PT Kekar Djaya Alumindo Logo"
-          class="h-12 w-auto object-contain rounded shadow-md border border-amber-500/30">
-        <div>
-          <span class="block text-sm sm:text-base font-black text-amber-400 uppercase tracking-wider leading-none">PT
-            KEKAR DJAYA</span>
-          <span class="block text-[10px] sm:text-xs font-bold text-zinc-300 uppercase tracking-widest mt-1">ALUMINDO
-            (Kontraktor & Supplier)</span>
+  <!-- Header / Navbar -->
+  <header class="bg-ink sticky top-0 z-40 border-b hairline-dark">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-20 flex justify-between items-center gap-4">
+      <!-- Logo Perusahaan (slot logo.jpg dipertahankan) -->
+      <a href="#beranda" class="flex items-center gap-3 shrink-0">
+        <div
+          class="w-11 h-11 bg-[#111715] border hairline-dark flex items-center justify-center overflow-hidden shrink-0">
+          <img src="logo.jpg" alt="Logo PT Kekar Djaya Alumindo" class="w-full h-full object-contain"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+          <span style="display:none"
+            class="w-full h-full items-center justify-center font-mono text-[11px] font-medium text-kuning tracking-wider">KDA</span>
+        </div>
+        <div class="leading-none">
+          <span class="block text-sm sm:text-base font-semibold text-white tracking-[-0.02em]">PT Kekar Djaya
+            Alumindo</span>
+          <span class="block font-mono text-[10px] text-[#bfc5c1] uppercase tracking-[0.08em] mt-1">Kontraktor &amp;
+            Supplier</span>
         </div>
       </a>
 
-      <nav class="hidden md:flex space-x-6 text-sm font-semibold text-zinc-300">
-        <a href="#beranda" class="hover:text-amber-400 transition">Beranda</a>
-        <a href="#layanan" class="hover:text-amber-400 transition">Layanan & Produk</a>
-        <a href="#keunggulan" class="hover:text-amber-400 transition">Keunggulan</a>
-        <a href="#pemesanan" class="hover:text-amber-400 transition">Cara Order</a>
-        <a href="#kontak" class="hover:text-amber-400 transition">Kontak</a>
+      <nav class="hidden lg:flex items-center gap-7 font-mono text-[12px] uppercase tracking-[0.06em] text-[#bfc5c1]">
+        <a href="#profil" class="hover:text-white transition-colors">Beranda</a>
+        <a href="#layanan" class="hover:text-white transition-colors">Katalog</a>
+        <a href="#keunggulan" class="hover:text-white transition-colors">Keunggulan</a>
+        <a href="#pemesanan" class="hover:text-white transition-colors">Cara Order</a>
+        <a href="#faq" class="hover:text-white transition-colors">FAQ</a>
+        <a href="#kontak" class="hover:text-white transition-colors">Kontak</a>
       </nav>
 
-      <a href="https://wa.me/6281283831336?text=Halo%20PT%20Kekar%20Djaya%20Alumindo,%20saya%20ingin%20konsultasi%20proyek"
-        target="_blank"
-        class="bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-600 hover:to-amber-700 text-zinc-950 font-extrabold px-4 py-2 rounded-lg text-xs sm:text-sm flex items-center shadow-lg transition">
-        <i class="fa-brands fa-whatsapp text-lg mr-2"></i> Konsultasi Gratis
-      </a>
+      <div class="flex items-center gap-2">
+        <a href="https://wa.me/6281283831336" target="_blank" rel="noopener"
+          class="hidden sm:inline-flex items-center gap-2 border border-white/35 hover:border-kuning hover:bg-kuning hover:text-ink text-white font-mono text-[11px] uppercase tracking-[0.08em] px-4 py-2.5 transition-colors">
+          Konsultasi <span aria-hidden="true">↗</span>
+        </a>
+        <button id="mobile-menu-btn" type="button" aria-label="Buka menu navigasi" aria-expanded="false"
+          class="lg:hidden w-10 h-10 border hairline-dark text-white hover:border-kuning hover:text-kuning flex items-center justify-center transition-colors">
+          <i class="fa-solid fa-bars text-sm"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-inktop border-t hairline-dark">
+      <nav
+        class="max-w-7xl mx-auto px-4 py-4 flex flex-col font-mono text-xs uppercase tracking-[0.08em] text-[#bfc5c1]">
+        <a href="#profil" class="py-3 border-b hairline-dark hover:text-kuning">01 / Profil Perusahaan</a>
+        <a href="#layanan" class="py-3 border-b hairline-dark hover:text-kuning">02 / Katalog Produk</a>
+        <a href="#keunggulan" class="py-3 border-b hairline-dark hover:text-kuning">03 / Keunggulan &amp; Proses</a>
+        <a href="#pemesanan" class="py-3 border-b hairline-dark hover:text-kuning">04 / Cara Order</a>
+        <a href="#faq" class="py-3 border-b hairline-dark hover:text-kuning">05 / FAQ</a>
+        <a href="#kontak" class="py-3 border-b hairline-dark hover:text-kuning">06 / Lokasi &amp; Kontak</a>
+        <a href="https://wa.me/6281283831336" target="_blank" rel="noopener"
+          class="mt-4 inline-flex items-center justify-center gap-2 bg-biru text-white font-medium py-3 px-4">
+          Hubungi Via WhatsApp ↗
+        </a>
+      </nav>
     </div>
   </header>
 
-  <!-- Hero Section -->
-  <section id="beranda"
-    class="relative bg-gradient-to-b from-zinc-900 via-zinc-950 to-black text-white py-16 md:py-24 px-4 border-b border-amber-500/20">
-    <div class="max-w-4xl mx-auto text-center space-y-6">
+  <!-- Band 1: Hero & Company Profile Singkat (#070b0a) -->
+  <section id="beranda" class="bg-ink text-white border-b hairline-dark">
+    <div id="profil" class="max-w-7xl mx-auto px-4 sm:px-6 pt-12 pb-20 md:pt-16 md:pb-28">
+      <!-- Breadcrumb -->
+      <div class="font-mono text-[11px] uppercase tracking-[0.08em] text-[#bfc5c1] mb-10 flex items-center gap-2">
+        <span class="border-b border-white/30 pb-0.5 text-white">Beranda</span>
+        <span>/</span>
+        <span>Profil Perusahaan</span>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+        <!-- Kiri: Company Profile Singkat -->
+        <div class="lg:col-span-7 space-y-6">
+          <p class="font-mono text-[11px] uppercase tracking-[0.1em] text-[#bfc5c1]">
+            <span class="text-kuning mr-2">—</span>Kontraktor &amp; Supplier Aluminium Bogor
+          </p>
+
+          <h1 class="text-[2.4rem] sm:text-5xl md:text-[3.75rem] font-medium uppercase leading-[1.03] track-h1">
+            <span class="block text-white">PT Kekar Djaya</span>
+            <span class="block text-kuning">Alumindo.</span>
+          </h1>
+
+          <p class="text-[#bfc5c1] text-base sm:text-lg leading-relaxed max-w-2xl font-normal">
+            Perusahaan kontraktor dan supplier aluminium yang berbasis di Jl. Sholeh Iskandar No 80, Kayu Manis, Bogor.
+            Kami mengerjakan kebutuhan <strong class="text-white font-medium">jendela &amp; kusen aluminium</strong>,
+            <strong class="text-white font-medium">jendela bulat &amp; bending custom</strong>,
+            <strong class="text-white font-medium">kitchen set aluminium ACP</strong>,
+            <strong class="text-white font-medium">jendela lengkung</strong>, serta
+            <strong class="text-white font-medium">partisi kaca / tempered</strong> langsung dari workshop kami dengan
+            pengerjaan rapi dan material tahan lama.
+          </p>
+
+          <!-- Highlight info singkat perusahaan -->
+          <div class="grid grid-cols-2 sm:grid-cols-3 border-t hairline-dark pt-6 gap-6 max-w-xl font-mono">
+            <div>
+              <span class="block text-[10px] uppercase tracking-[0.08em] text-[#bfc5c1]">Lokasi Workshop</span>
+              <span class="block text-sm text-white mt-1">Bogor, Jawa Barat</span>
+            </div>
+            <div>
+              <span class="block text-[10px] uppercase tracking-[0.08em] text-[#bfc5c1]">Jam Operasional</span>
+              <span class="block text-sm text-white mt-1">Sen–Sab, 08–17</span>
+            </div>
+            <div class="col-span-2 sm:col-span-1">
+              <span class="block text-[10px] uppercase tracking-[0.08em] text-[#bfc5c1]">Lini Katalog</span>
+              <span class="block text-sm text-kuning mt-1">05 Kategori Utama</span>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-3 pt-2">
+            <a href="https://wa.me/6281283831336" target="_blank" rel="noopener"
+              class="inline-flex items-center gap-2 bg-biru hover:bg-kuning hover:text-ink text-white font-mono text-[11px] uppercase tracking-[0.08em] font-medium px-6 py-3.5 transition-colors">
+              Mulai Konsultasi <span aria-hidden="true">↗</span>
+            </a>
+            <a href="#layanan"
+              class="inline-flex items-center gap-2 border border-white/35 hover:border-white text-white font-mono text-[11px] uppercase tracking-[0.08em] px-6 py-3.5 transition-colors">
+              Lihat Katalog <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Kanan: Slot Foto Toko / Workshop (offset blok kuning #ffbb0f ala referensi) -->
+        <div class="lg:col-span-5">
+          <div class="relative mx-auto max-w-md lg:max-w-none pr-3 pb-3 sm:pr-4 sm:pb-4">
+            <!-- Offset solid kuning -->
+            <div class="absolute inset-0 translate-x-3 translate-y-3 sm:translate-x-4 sm:translate-y-4 bg-kuning"
+              aria-hidden="true"></div>
+
+            <!-- Frame Foto Toko (ganti src="images/toko.jpg" saat foto sudah siap) -->
+            <div
+              class="relative bg-[#111615] border hairline-dark aspect-[4/3] w-full overflow-hidden blueprint-grid flex flex-col justify-between">
+              <img src="images/toko.jpg" alt="Foto Toko PT Kekar Djaya Alumindo Bogor"
+                class="w-full h-full object-cover hidden"
+                onload="this.classList.remove('hidden'); this.nextElementSibling.classList.add('hidden');">
+
+              <!-- Placeholder sementara sampai foto toko tersedia -->
+              <div class="flex-1 flex flex-col items-center justify-center p-6 text-center">
+                <div class="w-12 h-12 border border-kuning/60 text-kuning flex items-center justify-center mb-4">
+                  <i class="fa-regular fa-building text-lg"></i>
+                </div>
+                <p class="font-mono text-[11px] uppercase tracking-[0.12em] text-kuning">Foto Toko / Workshop</p>
+                <p class="text-xs text-[#bfc5c1] mt-2 max-w-[240px] leading-relaxed">
+                  Ruang ini disiapkan untuk menampilkan foto fisik toko &amp; workshop PT Kekar Djaya Alumindo.
+                </p>
+                <span
+                  class="mt-4 inline-block font-mono text-[10px] uppercase tracking-[0.08em] text-white/60 border hairline-dark px-2.5 py-1">
+                  File menyusul: images/toko.jpg
+                </span>
+              </div>
+
+              <!-- Label bar bawah pada frame foto -->
+              <div class="bg-ink/90 border-t hairline-dark px-4 py-3 flex items-center justify-between gap-3">
+                <span class="font-mono text-[10px] uppercase tracking-[0.08em] text-[#bfc5c1] truncate">
+                  KDA / Workshop Bogor
+                </span>
+                <span class="text-xs font-medium text-white shrink-0">Kayu Manis</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Band 2: Statement Kuning (#ffbb0f) -->
+  <section class="bg-kuning text-ink">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-16 md:py-24">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        <div class="lg:col-span-7 space-y-5">
+          <p class="font-mono text-[11px] uppercase tracking-[0.1em] text-ink/75">
+            <span class="mr-2">—</span>Mengapa Aluminium
+          </p>
+          <h2 class="text-3xl sm:text-4xl md:text-[2.85rem] font-medium leading-[1.08] track-h2 text-ink">
+            Kualitas bangunan berawal dari profil yang presisi dan tahan lama.
+          </h2>
+        </div>
+
+        <div class="lg:col-span-5 lg:border-l hairline-light lg:pl-10">
+          <blockquote class="text-base sm:text-lg leading-relaxed text-ink/90 font-normal">
+            “Kami mengerjakan setiap kusen, jendela, dan kitchen set aluminium berdasarkan ukuran nyata lokasi
+            Anda—anti-rayap, tahan air, minim perawatan, dan rapi saat terpasang.”
+          </blockquote>
+          <p class="font-mono text-[11px] uppercase tracking-[0.08em] text-ink/70 mt-4">
+            — PT Kekar Djaya Alumindo, Bogor
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Band 3: Katalog 4 Card dalam 1 Baris Desktop (Referensi Gambar Ke-3, #eeeee8) -->
+  <section id="layanan" class="bg-paper text-ink border-b hairline-light">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-16 md:py-24">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-end mb-12 md:mb-14">
+        <div class="lg:col-span-8 space-y-3">
+          <p class="font-mono text-[11px] uppercase tracking-[0.1em] text-ink/65">
+            <span class="text-biru mr-2">—</span>Katalog Produk &amp; Layanan
+          </p>
+          <h2 class="text-3xl sm:text-4xl md:text-[3rem] font-medium leading-[1.06] track-h2">
+            Pilihan produk
+            <span class="block text-biru">utama kami.</span>
+          </h2>
+        </div>
+        <div class="lg:col-span-4">
+          <p class="text-sm sm:text-base text-ink/70 leading-relaxed">
+            Pilih kategori di bawah untuk melihat daftar model, harga, serta opsi ukuran custom langsung dari katalog
+            kami.
+          </p>
+        </div>
+      </div>
+
+      <!-- 5 Card Editorial Flat Grid: 1 baris di desktop (lg:grid-cols-5), 3 di md, 2 di sm, 1 di mobile. Rasio gambar 1:1 utuh tanpa crop -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-x-5 gap-y-12">
+
+        <!-- Card 1: Jendela & Kusen Aluminium -->
+        <a href="katalog.html?kategori=kusen-aluminium" class="group flex flex-col">
+          <div class="flex items-center justify-between pb-2.5 border-b border-ink">
+            <span class="font-mono text-[10px] uppercase tracking-[0.08em] text-biru font-medium">
+              01 / Kusen &amp; Jendela
+            </span>
+          </div>
+          <div class="mt-3 aspect-square w-full bg-white overflow-hidden border hairline-light">
+            <img src="images/katalog/WhatsApp Image 2026-11-22 at 6.09.35 PM.jpeg" alt="Jendela &amp; Kusen Aluminium"
+              class="w-full h-full object-contain transition-transform duration-500 group-hover:scale-105">
+          </div>
+          <div class="pt-4 flex flex-col flex-grow">
+            <h3 class="text-lg font-medium leading-snug track-h3 text-ink group-hover:text-biru transition-colors">
+              Jendela &amp; Kusen Aluminium
+            </h3>
+            <p class="font-mono text-[10px] text-biru mt-2">
+              12 Produk • Mulai Rp290.000/m
+            </p>
+            <p class="text-xs sm:text-sm text-ink/70 leading-relaxed mt-2.5 flex-grow">
+              Jendela, pintu, kusen standar, serta bentuk lengkung dan bulat untuk kebutuhan rumah maupun proyek.
+            </p>
+            <div
+              class="pt-4 mt-4 border-t hairline-light flex items-center justify-between font-mono text-[10px] uppercase tracking-[0.06em] text-ink/80 group-hover:text-biru transition-colors">
+              <span><i class="fa-solid fa-door-closed mr-1.5 text-[10px]"></i> Lihat Katalog</span>
+              <span aria-hidden="true">↗</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Card 2: Jendela Bulat (eks Bending Custom) -->
+        <a href="katalog.html?kategori=jendela-bulat" class="group flex flex-col">
+          <div class="flex items-center justify-between pb-2.5 border-b border-ink">
+            <span class="font-mono text-[10px] uppercase tracking-[0.08em] text-biru font-medium">
+              02 / Jendela Bulat
+            </span>
+          </div>
+          <div
+            class="mt-3 aspect-square w-full bg-ink blueprint-grid overflow-hidden border hairline-light flex flex-col items-center justify-center relative">
+            <svg viewBox="0 0 120 120"
+              class="w-20 h-20 text-kuning transition-transform duration-500 group-hover:scale-105" fill="none"
+              stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+              <circle cx="60" cy="60" r="44"></circle>
+              <circle cx="60" cy="60" r="36" stroke-opacity="0.45" stroke-width="1.5"></circle>
+              <line x1="60" y1="16" x2="60" y2="104" stroke-opacity="0.5" stroke-width="1.5"></line>
+              <line x1="16" y1="60" x2="104" y2="60" stroke-opacity="0.5" stroke-width="1.5"></line>
+            </svg>
+            <span class="absolute bottom-2.5 left-3 font-mono text-[9px] uppercase tracking-[0.1em] text-[#bfc5c1]">
+              Custom Radius
+            </span>
+          </div>
+          <div class="pt-4 flex flex-col flex-grow">
+            <h3 class="text-lg font-medium leading-snug track-h3 text-ink group-hover:text-biru transition-colors">
+              Jendela Bulat
+            </h3>
+            <p class="font-mono text-[10px] text-biru mt-2">
+              03 Produk • Custom Order
+            </p>
+            <p class="text-xs sm:text-sm text-ink/70 leading-relaxed mt-2.5 flex-grow">
+              Jasa pemutaran dan bending aluminium custom untuk stoper, tutup M, transom, serta jendela bulat sesuai
+              desain.
+            </p>
+            <div
+              class="pt-4 mt-4 border-t hairline-light flex items-center justify-between font-mono text-[10px] uppercase tracking-[0.06em] text-ink/80 group-hover:text-biru transition-colors">
+              <span><i class="fa-solid fa-circle-notch mr-1.5 text-[10px]"></i> Lihat Katalog</span>
+              <span aria-hidden="true">↗</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Card 3: Kitchen Set Aluminium -->
+        <a href="katalog.html?kategori=kitchen-set-aluminium" class="group flex flex-col">
+          <div class="flex items-center justify-between pb-2.5 border-b border-ink">
+            <span class="font-mono text-[10px] uppercase tracking-[0.08em] text-biru font-medium">
+              03 / Kitchen Set
+            </span>
+          </div>
+          <div class="mt-3 aspect-square w-full bg-white overflow-hidden border hairline-light">
+            <img src="images/katalog/Aluminum_kitchen_set_displayed_1308196c.jpg" alt="Kitchen Set Aluminium"
+              class="w-full h-full object-contain transition-transform duration-500 group-hover:scale-105">
+          </div>
+          <div class="pt-4 flex flex-col flex-grow">
+            <h3 class="text-lg font-medium leading-snug track-h3 text-ink group-hover:text-biru transition-colors">
+              Kitchen Set Aluminium
+            </h3>
+            <p class="font-mono text-[10px] text-biru mt-2">
+              10 Produk • Mulai Rp2.105.000/m
+            </p>
+            <p class="text-xs sm:text-sm text-ink/70 leading-relaxed mt-2.5 flex-grow">
+              Pembuatan kitchen set aluminium anti-rayap/air, lemari bawah tangga, dan kabinet custom modern.
+            </p>
+            <div
+              class="pt-4 mt-4 border-t hairline-light flex items-center justify-between font-mono text-[10px] uppercase tracking-[0.06em] text-ink/80 group-hover:text-biru transition-colors">
+              <span><i class="fa-solid fa-kitchen-set mr-1.5 text-[10px]"></i> Lihat Katalog</span>
+              <span aria-hidden="true">↗</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Card 4: Jendela Lengkung (3 slot produk siap diisi) -->
+        <a href="katalog.html?kategori=jendela-lengkung" class="group flex flex-col">
+          <div class="flex items-center justify-between pb-2.5 border-b border-ink">
+            <span class="font-mono text-[10px] uppercase tracking-[0.08em] text-biru font-medium">
+              04 / Jendela Lengkung
+            </span>
+          </div>
+          <div
+            class="mt-3 aspect-square w-full bg-ink blueprint-grid overflow-hidden border hairline-light flex flex-col items-center justify-center relative">
+            <svg viewBox="0 0 120 120"
+              class="w-20 h-20 text-kuning transition-transform duration-500 group-hover:scale-105" fill="none"
+              stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+              <path d="M24 102 V54 A36 36 0 0 1 96 54 V102 Z"></path>
+              <path d="M32 94 V54 A28 28 0 0 1 88 54 V94" stroke-opacity="0.45" stroke-width="1.5"></path>
+              <line x1="60" y1="18" x2="60" y2="102" stroke-opacity="0.5" stroke-width="1.5"></line>
+              <line x1="24" y1="60" x2="96" y2="60" stroke-opacity="0.5" stroke-width="1.5"></line>
+            </svg>
+            <span class="absolute bottom-2.5 left-3 font-mono text-[9px] uppercase tracking-[0.1em] text-[#bfc5c1]">
+              Custom Lengkung
+            </span>
+          </div>
+          <div class="pt-4 flex flex-col flex-grow">
+            <h3 class="text-lg font-medium leading-snug track-h3 text-ink group-hover:text-biru transition-colors">
+              Jendela Lengkung
+            </h3>
+            <p class="font-mono text-[10px] text-biru mt-2">
+              03 Produk • Custom Order
+            </p>
+            <p class="text-xs sm:text-sm text-ink/70 leading-relaxed mt-2.5 flex-grow">
+              Jendela lengkung aluminium presisi untuk gaya modern maupun klasik, ukuran dan radius custom.
+            </p>
+            <div
+              class="pt-4 mt-4 border-t hairline-light flex items-center justify-between font-mono text-[10px] uppercase tracking-[0.06em] text-ink/80 group-hover:text-biru transition-colors">
+              <span><i class="fa-solid fa-archway mr-1.5 text-[10px]"></i> Lihat Katalog</span>
+              <span aria-hidden="true">↗</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Card 5: Partisi Kaca / Tempered (Coming Soon) -->
+        <a href="katalog.html?kategori=partisi-kaca" class="group flex flex-col">
+          <div class="flex items-center justify-between pb-2.5 border-b border-ink">
+            <span class="font-mono text-[10px] uppercase tracking-[0.08em] text-biru font-medium">
+              05 / Partisi Kaca
+            </span>
+          </div>
+          <div
+            class="mt-3 aspect-square w-full bg-ink blueprint-grid overflow-hidden border hairline-light flex flex-col items-center justify-center relative">
+            <span
+              class="absolute top-2.5 right-2.5 bg-kuning text-ink font-mono text-[9px] font-medium uppercase tracking-[0.08em] px-2 py-0.5">
+              Coming Soon
+            </span>
+            <svg viewBox="0 0 120 120"
+              class="w-20 h-20 text-kuning transition-transform duration-500 group-hover:scale-105" fill="none"
+              stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+              <rect x="20" y="20" width="80" height="80"></rect>
+              <line x1="60" y1="20" x2="60" y2="100" stroke-opacity="0.7" stroke-width="2"></line>
+              <line x1="20" y1="60" x2="100" y2="60" stroke-opacity="0.45" stroke-width="1.5"></line>
+            </svg>
+            <span class="absolute bottom-2.5 left-3 font-mono text-[9px] uppercase tracking-[0.1em] text-[#bfc5c1]">
+              Katalog Menyusul
+            </span>
+          </div>
+          <div class="pt-4 flex flex-col flex-grow">
+            <h3 class="text-lg font-medium leading-snug track-h3 text-ink group-hover:text-biru transition-colors">
+              Partisi Kaca / Tempered
+            </h3>
+            <p class="font-mono text-[10px] text-biru mt-2">
+              Status • Coming Soon
+            </p>
+            <p class="text-xs sm:text-sm text-ink/70 leading-relaxed mt-2.5 flex-grow">
+              Partisi penyekat ruangan dan pintu kaca tempered frameless untuk kantor, ruko, shower room, dan toko.
+            </p>
+            <div
+              class="pt-4 mt-4 border-t hairline-light flex items-center justify-between font-mono text-[10px] uppercase tracking-[0.06em] text-ink/80 group-hover:text-biru transition-colors">
+              <span><i class="fa-regular fa-clock mr-1.5 text-[10px]"></i> Status Katalog</span>
+              <span aria-hidden="true">↗</span>
+            </div>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Band 4: Keunggulan & Alur Kerja (#eeeee8, Asymmetric 2-Column) -->
+  <section id="keunggulan" class="bg-paper text-ink">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-16 md:py-24">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16">
+        <div class="lg:col-span-5 space-y-4">
+          <p class="font-mono text-[11px] uppercase tracking-[0.1em] text-ink/65">
+            <span class="text-biru mr-2">—</span>Keunggulan &amp; Proses
+          </p>
+          <h2 class="text-3xl sm:text-4xl md:text-[2.9rem] font-medium leading-[1.06] track-h2">
+            Alur kerja yang tepat,
+            <span class="block text-biru">dari ukur hingga pasang.</span>
+          </h2>
+          <p class="text-sm sm:text-base text-ink/70 leading-relaxed pt-2">
+            Setiap pesanan ditangani langsung oleh tim workshop kami di Bogor agar hasil akhir presisi, kokoh, dan
+            sesuai rencana bangunan Anda.
+          </p>
+        </div>
+
+        <div class="lg:col-span-7 border-t hairline-light">
+          <div class="py-7 border-b hairline-light flex items-start gap-6 sm:gap-10">
+            <span class="font-mono text-xs text-biru font-medium pt-1.5 shrink-0">01</span>
+            <div>
+              <h3 class="text-xl sm:text-2xl font-medium track-h3 text-ink">Konsultasi &amp; Estimasi Awal</h3>
+              <p class="text-sm text-ink/70 leading-relaxed mt-2">
+                Kirimkan kebutuhan jenis pekerjaan, perkiraan ukuran, atau referensi model lewat WhatsApp untuk
+                mendapatkan gambaran spesifikasi dan harga awal.
+              </p>
+            </div>
+          </div>
+
+          <div class="py-7 border-b hairline-light flex items-start gap-6 sm:gap-10">
+            <span class="font-mono text-xs text-biru font-medium pt-1.5 shrink-0">02</span>
+            <div>
+              <h3 class="text-xl sm:text-2xl font-medium track-h3 text-ink">Ukur Lokasi &amp; Pilihan Profil</h3>
+              <p class="text-sm text-ink/70 leading-relaxed mt-2">
+                Tim kami menyesuaikan ukuran di lapangan sekaligus membantu pemilihan merek profil aluminium, jenis
+                kaca, panel ACP, dan warna finishing.
+              </p>
+            </div>
+          </div>
+
+          <div class="py-7 border-b hairline-light flex items-start gap-6 sm:gap-10">
+            <span class="font-mono text-xs text-biru font-medium pt-1.5 shrink-0">03</span>
+            <div>
+              <h3 class="text-xl sm:text-2xl font-medium track-h3 text-ink">Fabrikasi Presisi di Workshop</h3>
+              <p class="text-sm text-ink/70 leading-relaxed mt-2">
+                Pemotongan, perakitan, hingga pengerjaan bending lengkung dan bulat dilakukan langsung di workshop Jl.
+                Sholeh Iskandar No 80, Bogor.
+              </p>
+            </div>
+          </div>
+
+          <div class="py-7 border-b hairline-light flex items-start gap-6 sm:gap-10">
+            <span class="font-mono text-xs text-biru font-medium pt-1.5 shrink-0">04</span>
+            <div>
+              <h3 class="text-xl sm:text-2xl font-medium track-h3 text-ink">Pengiriman &amp; Pemasangan Rapi</h3>
+              <p class="text-sm text-ink/70 leading-relaxed mt-2">
+                Produk dikirim dan dipasang dengan sealant rapi serta pengecekan fungsi bukaan, kunci, dan engsel
+                sebelum serah terima.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Band 5: Cara Pemesanan (#070b0a, 2-Column Split) -->
+  <section id="pemesanan" class="bg-ink text-white border-y hairline-dark">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-16 md:py-24">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+        <div class="lg:col-span-6 space-y-5">
+          <p class="font-mono text-[11px] uppercase tracking-[0.1em] text-[#bfc5c1]">
+            <span class="text-kuning mr-2">—</span>Konsultasi &amp; Pemesanan
+          </p>
+          <h2 class="text-3xl sm:text-4xl md:text-[3rem] font-medium leading-[1.06] track-h2">
+            Mulai dari kebutuhan,
+            <span class="block text-kuning">bukan paket kaku.</span>
+          </h2>
+          <p class="text-sm sm:text-base text-[#bfc5c1] leading-relaxed max-w-lg">
+            Semua ukuran dapat dibuat custom mengikuti kondisi bangunan Anda. Siapkan 4 informasi singkat di samping
+            saat menghubungi kami lewat WhatsApp.
+          </p>
+          <div class="pt-2">
+            <a href="https://wa.me/6281283831336" target="_blank" rel="noopener"
+              class="inline-flex items-center gap-2 bg-biru hover:bg-kuning hover:text-ink text-white font-mono text-[11px] uppercase tracking-[0.08em] font-medium px-6 py-3.5 transition-colors">
+              Hubungi Via WhatsApp <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6 lg:border-l hairline-dark lg:pl-12">
+          <p class="font-mono text-[11px] uppercase tracking-[0.1em] text-[#bfc5c1] mb-6">
+            Format Informasi Order
+          </p>
+          <div class="border-t hairline-dark divide-y hairline-dark font-mono text-sm">
+            <div class="py-4 flex items-baseline gap-4">
+              <span class="text-kuning text-xs shrink-0">01</span>
+              <span class="text-white">Nama Lengkap</span>
+            </div>
+            <div class="py-4 flex items-baseline gap-4">
+              <span class="text-kuning text-xs shrink-0">02</span>
+              <div>
+                <span class="text-white block">Jenis Pekerjaan</span>
+                <span class="text-xs text-[#bfc5c1] font-sans">Jendela &amp; Kusen / Jendela Bulat / Kitchen Set /
+                  Jendela Lengkung / Partisi Kaca</span>
+              </div>
+            </div>
+            <div class="py-4 flex items-baseline gap-4">
+              <span class="text-kuning text-xs shrink-0">03</span>
+              <span class="text-white">Ukuran / Volume Estimasi</span>
+            </div>
+            <div class="py-4 flex items-baseline gap-4">
+              <span class="text-kuning text-xs shrink-0">04</span>
+              <span class="text-white">Alamat Proyek / Pengiriman</span>
+            </div>
+          </div>
+          <p class="text-xs text-[#bfc5c1] mt-5 leading-relaxed">
+            *Sertakan juga foto denah, sketsa, atau foto lokasi jika ada agar estimasi lebih akurat.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Band 6: FAQ Accordion (#eeeee8) -->
+  <section id="faq" class="bg-paper text-ink border-b hairline-light">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-16 md:py-24">
+      <div class="flex flex-wrap items-end justify-between gap-6 mb-12">
+        <div class="space-y-3">
+          <p class="font-mono text-[11px] uppercase tracking-[0.1em] text-ink/65">
+            <span class="text-biru mr-2">—</span>FAQ
+          </p>
+          <h2 class="text-3xl sm:text-4xl md:text-[2.9rem] font-medium leading-[1.06] track-h2">
+            Hal penting sebelum
+            <span class="block text-biru">kita mulai.</span>
+          </h2>
+        </div>
+        <a href="https://wa.me/6281283831336" target="_blank" rel="noopener"
+          class="font-mono text-[11px] uppercase tracking-[0.08em] text-ink border-b border-ink pb-1 hover:text-biru hover:border-biru transition-colors">
+          Tanya langsung ↗
+        </a>
+      </div>
+
+      <div class="border-t hairline-light divide-y hairline-light">
+        <!-- FAQ 01 -->
+        <div class="faq-item">
+          <button type="button" aria-expanded="true"
+            class="faq-toggle w-full py-6 flex items-center justify-between gap-6 text-left group">
+            <div class="flex items-baseline gap-6 sm:gap-10">
+              <span class="font-mono text-xs text-biru font-medium shrink-0">01</span>
+              <span class="text-lg sm:text-xl font-medium track-h3 text-ink group-hover:text-biru transition-colors">
+                Apakah ukuran dan warna produk bisa custom sesuai lokasi?
+              </span>
+            </div>
+            <span class="faq-icon font-mono text-xl text-ink shrink-0 w-6 text-center">×</span>
+          </button>
+          <div class="faq-panel pb-6 pl-10 sm:pl-14 pr-8 max-w-3xl">
+            <p class="text-sm sm:text-base text-ink/75 leading-relaxed">
+              Ya. Seluruh produk Jendela &amp; Kusen Aluminium, Jendela Bulat, maupun Kitchen Set Aluminium ACP dapat
+              dibuat custom mengikuti ukuran bukaan, pilihan warna, serta kebutuhan ruang bangunan Anda.
+            </p>
+          </div>
+        </div>
+
+        <!-- FAQ 02 -->
+        <div class="faq-item">
+          <button type="button" aria-expanded="false"
+            class="faq-toggle w-full py-6 flex items-center justify-between gap-6 text-left group">
+            <div class="flex items-baseline gap-6 sm:gap-10">
+              <span class="font-mono text-xs text-biru font-medium shrink-0">02</span>
+              <span class="text-lg sm:text-xl font-medium track-h3 text-ink group-hover:text-biru transition-colors">
+                Kenapa katalog Partisi Kaca / Tempered masih berstatus Coming Soon?
+              </span>
+            </div>
+            <span class="faq-icon font-mono text-xl text-ink shrink-0 w-6 text-center">+</span>
+          </button>
+          <div class="faq-panel hidden pb-6 pl-10 sm:pl-14 pr-8 max-w-3xl">
+            <p class="text-sm sm:text-base text-ink/75 leading-relaxed">
+              Saat ini dokumentasi foto dan daftar varian produk Partisi Kaca / Tempered sedang kami siapkan. Anda tetap
+              dapat berkonsultasi langsung lewat WhatsApp apabila memiliki kebutuhan partisi kaca atau pintu tempered.
+            </p>
+          </div>
+        </div>
+
+        <!-- FAQ 03 -->
+        <div class="faq-item">
+          <button type="button" aria-expanded="false"
+            class="faq-toggle w-full py-6 flex items-center justify-between gap-6 text-left group">
+            <div class="flex items-baseline gap-6 sm:gap-10">
+              <span class="font-mono text-xs text-biru font-medium shrink-0">03</span>
+              <span class="text-lg sm:text-xl font-medium track-h3 text-ink group-hover:text-biru transition-colors">
+                Di mana lokasi workshop dan jam bukanya?
+              </span>
+            </div>
+            <span class="faq-icon font-mono text-xl text-ink shrink-0 w-6 text-center">+</span>
+          </button>
+          <div class="faq-panel hidden pb-6 pl-10 sm:pl-14 pr-8 max-w-3xl">
+            <p class="text-sm sm:text-base text-ink/75 leading-relaxed">
+              Workshop kami berlokasi di Jl. Sholeh Iskandar No 80, RT 01 RW 01, Kayu Manis, Kec. Tanah Sereal, Kota
+              Bogor, Jawa Barat 16169. Buka setiap hari Senin – Sabtu pukul 08.00 – 17.00 WIB.
+            </p>
+          </div>
+        </div>
+
+        <!-- FAQ 04 -->
+        <div class="faq-item">
+          <button type="button" aria-expanded="false"
+            class="faq-toggle w-full py-6 flex items-center justify-between gap-6 text-left group">
+            <div class="flex items-baseline gap-6 sm:gap-10">
+              <span class="font-mono text-xs text-biru font-medium shrink-0">04</span>
+              <span class="text-lg sm:text-xl font-medium track-h3 text-ink group-hover:text-biru transition-colors">
+                Apakah bisa memesan lewat marketplace?
+              </span>
+            </div>
+            <span class="faq-icon font-mono text-xl text-ink shrink-0 w-6 text-center">+</span>
+          </button>
+          <div class="faq-panel hidden pb-6 pl-10 sm:pl-14 pr-8 max-w-3xl">
+            <p class="text-sm sm:text-base text-ink/75 leading-relaxed">
+              Tersedia toko resmi kami di Tokopedia dan Shopee (tautan ada di bagian atas dan bawah halaman). Untuk
+              konsultasi ukuran custom atau pembelian proyek, silakan hubungi WhatsApp kami di 0812-8383-1336.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Band 7: Kantor & Workshop + Peta Lokasi (#eeeee8) -->
+  <section id="kontak" class="bg-paper text-ink">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-16 md:py-24">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-stretch">
+        <div class="lg:col-span-5 flex flex-col justify-between space-y-8">
+          <div class="space-y-4">
+            <p class="font-mono text-[11px] uppercase tracking-[0.1em] text-ink/65">
+              <span class="text-biru mr-2">—</span>Kantor &amp; Workshop
+            </p>
+            <h2 class="text-3xl sm:text-4xl font-medium leading-[1.08] track-h2">
+              Kunjungi workshop kami di Bogor.
+            </h2>
+            <p class="text-sm sm:text-base text-ink/70 leading-relaxed">
+              Silakan datang langsung untuk konsultasi teknis, melihat material sampel, atau pembicaraan kerja sama
+              proyek.
+            </p>
+          </div>
+
+          <div class="border-t hairline-light divide-y hairline-light text-sm">
+            <div class="py-4">
+              <span class="block font-mono text-[10px] uppercase tracking-[0.08em] text-biru mb-1">Alamat Lengkap</span>
+              <p class="text-ink leading-relaxed">
+                Jl. Sholeh Iskandar No 80, RT 01 RW 01, Kayu Manis, Kec. Tanah Sereal, Kota Bogor, Jawa Barat 16169
+              </p>
+            </div>
+            <div class="py-4 flex flex-wrap justify-between gap-4">
+              <div>
+                <span class="block font-mono text-[10px] uppercase tracking-[0.08em] text-biru mb-1">Jam
+                  Operasional</span>
+                <p class="text-ink">Senin - Sabtu: 08.00 - 17.00 WIB</p>
+              </div>
+              <div>
+                <span class="block font-mono text-[10px] uppercase tracking-[0.08em] text-biru mb-1">WhatsApp /
+                  Telepon</span>
+                <a href="https://wa.me/6281283831336" target="_blank" rel="noopener"
+                  class="text-ink font-medium hover:text-biru transition-colors">0812-8383-1336 ↗</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7">
+          <div class="w-full h-80 lg:h-full min-h-[340px] border border-ink bg-paperalt overflow-hidden">
+            <iframe title="Map Lokasi PT Kekar Djaya Alumindo"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d583.329458716034!2d106.76702534631256!3d-6.531544609702434!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69c3000f96206b%3A0x7ef20d14959b3b57!2sPT.KEKAR%20DJAYA%20ALUMINDO!5e0!3m2!1sen!2sid!4v1796943081602!5m2!1sen!2sid"
+              width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+              referrerpolicy="strict-origin-when-cross-origin">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Band 8: Final CTA Kuning (#ffbb0f) -->
+  <section class="bg-kuning text-ink relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-16 md:py-24 relative z-10">
+      <p class="font-mono text-[11px] uppercase tracking-[0.1em] text-ink/75 mb-4">
+        <span class="mr-2">—</span>Langkah Berikutnya
+      </p>
+      <h2 class="text-3xl sm:text-5xl md:text-[3.5rem] font-medium leading-[1.03] track-h1 max-w-3xl">
+        Siap mulai proyek
+        <span class="block text-biru">aluminium Anda?</span>
+      </h2>
+      <p class="text-sm sm:text-base text-ink/80 max-w-xl mt-5 leading-relaxed">
+        Ceritakan kebutuhan ukuran dan model yang Anda inginkan. Tim kami siap membantu konsultasi teknis dan estimasi
+        dari workshop di Bogor.
+      </p>
+      <div class="flex flex-wrap items-center gap-3 mt-8">
+        <a href="https://wa.me/6281283831336" target="_blank" rel="noopener"
+          class="inline-flex items-center gap-2 bg-ink hover:bg-biru text-white font-mono text-[11px] uppercase tracking-[0.08em] font-medium px-6 py-3.5 transition-colors">
+          Diskusikan Kebutuhan Anda <span aria-hidden="true">↗</span>
+        </a>
+        <a href="katalog.html?kategori=kusen-aluminium"
+          class="inline-flex items-center gap-2 border border-ink hover:bg-ink hover:text-kuning text-ink font-mono text-[11px] uppercase tracking-[0.08em] px-6 py-3.5 transition-colors">
+          Lihat Katalog Kami <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </div>
+    <!-- Subtle oversized geometric watermark -->
+    <div
+      class="hidden md:block absolute -right-10 -bottom-24 text-[22rem] font-bold leading-none text-ink/[0.06] select-none pointer-events-none"
+      aria-hidden="true">
+      K
+    </div>
+  </section>
+
+  <!-- Footer (#070b0a, 5 Columns) -->
+  <footer class="bg-ink text-[#bfc5c1] border-t hairline-dark">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 pt-16 pb-10">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-10 pb-14 border-b hairline-dark">
+        <!-- Brand Column -->
+        <div class="sm:col-span-2 lg:col-span-4 space-y-5">
+          <div class="flex items-center gap-3">
+            <div
+              class="w-10 h-10 bg-[#111715] border hairline-dark flex items-center justify-center overflow-hidden shrink-0">
+              <img src="logo.jpg" alt="Logo Footer" class="w-full h-full object-contain"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+              <span style="display:none"
+                class="w-full h-full items-center justify-center font-mono text-[10px] font-medium text-kuning">KDA</span>
+            </div>
+            <span class="text-white font-semibold text-base tracking-[-0.02em]">PT Kekar Djaya Alumindo</span>
+          </div>
+          <p class="text-xs leading-relaxed text-[#bfc5c1] max-w-xs">
+            Kontraktor &amp; supplier bangunan spesialis kusen aluminium, jendela bulat, kitchen set aluminium ACP, dan
+            jendela lengkung di Bogor, Jawa Barat.
+          </p>
+          <p class="inline-flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.08em] text-white">
+            <span class="w-1.5 h-1.5 rounded-full bg-kuning"></span>
+            Melayani Proyek &amp; Custom
+          </p>
+          <div class="flex items-center gap-2 pt-1">
+            <a href="https://youtube.com/@muhnizarsyarief?si=kYhC1F0byvSTD_RB" target="_blank" rel="noopener"
+              class="w-9 h-9 border hairline-dark hover:border-[#FF0000] hover:text-[#FF0000] flex items-center justify-center text-sm transition-colors"
+              title="YouTube" aria-label="YouTube">
+              <i class="fa-brands fa-youtube"></i>
+            </a>
+            <a href="https://www.instagram.com/kekardjayaalumindo" target="_blank" rel="noopener"
+              class="w-9 h-9 border hairline-dark hover:border-[#E4405F] hover:text-[#E4405F] flex items-center justify-center text-sm transition-colors"
+              title="Instagram" aria-label="Instagram">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a href="https://www.facebook.com/share/1DsCMbcDfX/" target="_blank" rel="noopener"
+              class="w-9 h-9 border hairline-dark hover:border-[#1877F2] hover:text-[#1877F2] flex items-center justify-center text-sm transition-colors"
+              title="Facebook" aria-label="Facebook">
+              <i class="fa-brands fa-facebook-f"></i>
+            </a>
+            <a href="https://www.tiktok.com/@kekardjayaalumindo" target="_blank" rel="noopener"
+              class="w-9 h-9 border hairline-dark hover:border-[#00F2EA] hover:text-[#00F2EA] flex items-center justify-center text-sm transition-colors"
+              title="TikTok" aria-label="TikTok">
+              <i class="fa-brands fa-tiktok"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Katalog Column -->
+        <div class="lg:col-span-2 space-y-3">
+          <h4 class="font-mono text-[11px] uppercase tracking-[0.1em] text-white/60">Katalog</h4>
+          <ul class="space-y-2.5 text-xs">
+            <li><a href="katalog.html?kategori=kusen-aluminium" class="hover:text-kuning transition-colors">Jendela
+                &amp; Kusen Aluminium</a></li>
+            <li><a href="katalog.html?kategori=jendela-bulat" class="hover:text-kuning transition-colors">Jendela
+                Bulat</a></li>
+            <li><a href="katalog.html?kategori=kitchen-set-aluminium"
+                class="hover:text-kuning transition-colors">Kitchen Set Aluminium</a></li>
+            <li><a href="katalog.html?kategori=jendela-lengkung" class="hover:text-kuning transition-colors">Jendela
+                Lengkung</a></li>
+            <li><a href="katalog.html?kategori=partisi-kaca" class="hover:text-kuning transition-colors">Partisi Kaca /
+                Tempered</a></li>
+          </ul>
+        </div>
+
+        <!-- Navigasi Column -->
+        <div class="lg:col-span-2 space-y-3">
+          <h4 class="font-mono text-[11px] uppercase tracking-[0.1em] text-white/60">Navigasi</h4>
+          <ul class="space-y-2.5 text-xs">
+            <li><a href="#profil" class="hover:text-kuning transition-colors">Profil Perusahaan</a></li>
+            <li><a href="#layanan" class="hover:text-kuning transition-colors">Katalog Produk</a></li>
+            <li><a href="#keunggulan" class="hover:text-kuning transition-colors">Keunggulan &amp; Proses</a></li>
+            <li><a href="#pemesanan" class="hover:text-kuning transition-colors">Cara Order</a></li>
+            <li><a href="#faq" class="hover:text-kuning transition-colors">FAQ</a></li>
+          </ul>
+        </div>
+
+        <!-- Marketplace Column -->
+        <div class="lg:col-span-2 space-y-3">
+          <h4 class="font-mono text-[11px] uppercase tracking-[0.1em] text-white/60">Marketplace</h4>
+          <ul class="space-y-2.5 text-xs">
+            <li><a href="https://tk.tokopedia.com/ZSbPTbAkj/" target="_blank" rel="noopener"
+                class="hover:text-[#03AC0E] transition-colors">Tokopedia ↗</a></li>
+            <li><a href="https://id.shp.ee/aXK7TWPg?share_channel_code=1" target="_blank" rel="noopener"
+                class="hover:text-[#EE4D2D] transition-colors">Shopee ↗</a></li>
+          </ul>
+        </div>
+
+        <!-- Kontak Column -->
+        <div class="lg:col-span-2 space-y-3">
+          <h4 class="font-mono text-[11px] uppercase tracking-[0.1em] text-white/60">Kontak</h4>
+          <div class="space-y-2.5 text-xs leading-relaxed">
+            <a href="https://wa.me/6281283831336" target="_blank" rel="noopener"
+              class="block text-white hover:text-kuning transition-colors">0812-8383-1336</a>
+            <p>Senin - Sabtu: 08.00 - 17.00 WIB</p>
+            <p>Jl. Sholeh Iskandar No 80, Kayu Manis, Tanah Sereal, Kota Bogor 16169</p>
+          </div>
+        </div>
+      </div>
 
       <div
-        class="inline-flex items-center bg-amber-500/10 border border-amber-500/40 px-4 py-1.5 rounded-full text-amber-300 text-xs font-semibold tracking-wide shadow">
-        <i class="fa-solid fa-building text-amber-400 mr-2"></i> KONTRAKTOR & SUPPLIER TERPERCAYA
+        class="pt-6 flex flex-wrap items-center justify-between gap-4 font-mono text-[10px] uppercase tracking-[0.06em] text-[#bfc5c1]/70">
+        <p>&copy; 2026 PT Kekar Djaya Alumindo. All rights reserved.</p>
+        <p>Bogor, Jawa Barat</p>
       </div>
-
-      <h1
-        class="text-3xl md:text-5xl font-black leading-tight tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-white via-amber-200 to-amber-400">
-        PT KEKAR DJAYA ALUMINDO
-      </h1>
-
-      <!-- Judul Mengerjakan -->
-      <p class="text-amber-400 font-semibold text-base md:text-lg uppercase tracking-wider mb-2">
-        ( KONTRAKTOR & SUPPLIER ) MENGERJAKAN :
-      </p>
-
-      <!-- Daftar Layanan Mengurut ke Bawah -->
-      <ul
-        class="text-left max-w-xl mx-auto space-y-2 text-zinc-300 text-sm md:text-base bg-zinc-900/60 p-5 md:p-6 rounded-2xl border border-zinc-800 shadow-xl">
-        <li class="flex items-start gap-2.5">
-          <i class="fa-solid fa-circle-check text-amber-400 mt-1 shrink-0"></i>
-          <span>Kusen Aluminium</span>
-        </li>
-        <li class="flex items-start gap-2.5">
-          <i class="fa-solid fa-circle-check text-amber-400 mt-1 shrink-0"></i>
-          <span>Kusen Aluminium Lengkung &amp; Bulat</span>
-        </li>
-        <li class="flex items-start gap-2.5">
-          <i class="fa-solid fa-circle-check text-amber-400 mt-1 shrink-0"></i>
-          <span>Kusen Aluminium Bending Custom</span>
-        </li>
-        <li class="flex items-start gap-2.5">
-          <i class="fa-solid fa-circle-check text-amber-400 mt-1 shrink-0"></i>
-          <span>Furniture (Kitchen Set Aluminium &amp; Lemari Bawah Tangga)</span>
-        </li>
-        <li class="flex items-start gap-2.5">
-          <i class="fa-solid fa-circle-check text-amber-400 mt-1 shrink-0"></i>
-          <span>Partisi Kaca / Tempered</span>
-        </li>
-        <li class="flex items-start gap-2.5">
-          <i class="fa-solid fa-circle-check text-amber-400 mt-1 shrink-0"></i>
-          <span>Rangka Baja Ringan</span>
-        </li>
-        <li class="flex items-start gap-2.5">
-          <i class="fa-solid fa-circle-check text-amber-400 mt-1 shrink-0"></i>
-          <span>Plafon (Gypsum &amp; PVC)</span>
-        </li>
-        <li class="flex items-start gap-2.5">
-          <i class="fa-solid fa-circle-check text-amber-400 mt-1 shrink-0"></i>
-          <span>Besi Tempa (Pagar, Ralling Tangga, Kanopi, dll)</span>
-        </li>
-        <li class="flex items-start gap-2.5">
-          <i class="fa-solid fa-circle-check text-amber-400 mt-1 shrink-0"></i>
-          <span>Stainless Steel (Ralling Tangga, Kanopi, dll)</span>
-        </li>
-        <li class="flex items-start gap-2.5">
-          <i class="fa-solid fa-circle-check text-amber-400 mt-1 shrink-0"></i>
-          <span>Bangun Baru &amp; Renovasi</span>
-        </li>
-        <li class="flex items-start gap-2.5">
-          <i class="fa-solid fa-circle-check text-amber-400 mt-1 shrink-0"></i>
-          <span>Jasa Bongkar Gedung (Jual Beli Besi Tua, dll)</span>
-        </li>
-        <li class="flex items-start gap-2.5">
-          <i class="fa-solid fa-ellipsis text-zinc-500 mt-1 shrink-0"></i>
-          <span class="text-zinc-400">Dan lain-lain</span>
-        </li>
-      </ul>
-      <div class="flex flex-col sm:flex-row justify-center gap-4 pt-4">
-        <a href="https://wa.me/6281283831336?text=Halo%20PT%20Kekar%20Djaya%20Alumindo,%20saya%20ingin%20konsultasi%20proyek"
-          target="_blank"
-          class="bg-green-600 hover:bg-green-700 text-white font-bold px-7 py-3.5 rounded-xl shadow-lg flex items-center justify-center transition">
-          <i class="fa-brands fa-whatsapp text-xl mr-2"></i> Hubungi Kami Via WA
-        </a>
-        <a href="#layanan"
-          class="bg-amber-500/10 hover:bg-amber-500/20 text-amber-300 font-semibold px-7 py-3.5 rounded-xl border border-amber-500/30 text-center transition">
-          Lihat Semua Layanan
-        </a>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- Section Layanan & Produk -->
-  <section id="layanan" class="py-16 md:py-24 max-w-7xl mx-auto px-4">
-    <div class="text-center max-w-3xl mx-auto mb-14 space-y-2">
-      <h2 class="text-xs font-extrabold text-amber-600 uppercase tracking-widest">Layanan Lengkap</h2>
-      <p class="text-2xl md:text-4xl font-extrabold text-zinc-900">Bidang Pengerjaan Perusahaan</p>
-    </div>
-
-    <!-- Cards Grid -->
-    <div class="flex flex-wrap justify-center gap-8">
-
-      <!-- Card 1: Kusen Aluminium Standard -->
-      <a href="katalog.html?kategori=kusen-aluminium"
-        class="group w-full sm:w-[calc(50%-1rem)] lg:w-[calc((100%-4rem)/3)] bg-white rounded-2xl shadow-md border border-zinc-200 overflow-hidden hover:border-amber-400 hover:shadow-xl hover:-translate-y-1 transition flex flex-col items-center text-center p-8 space-y-4">
-        <div
-          class="w-20 h-20 bg-zinc-100 text-zinc-800 rounded-2xl flex items-center justify-center border border-zinc-200 shadow-inner">
-          <i class="fa-solid fa-door-closed text-3xl"></i>
-        </div>
-        <h3 class="text-xl font-bold text-zinc-900">Jendela &amp; Kusen Aluminium</h3>
-        <p class="text-zinc-600 text-sm leading-relaxed flex-grow">
-          Jendela, pintu, kusen standar, serta bentuk lengkung dan bulat untuk kebutuhan rumah maupun proyek.
-        </p>
-        <span class="inline-flex items-center text-xs font-bold text-amber-600 group-hover:text-amber-700 pt-2">
-          Lihat Katalog <i class="fa-solid fa-arrow-right ml-1.5 transition-transform group-hover:translate-x-1"></i>
-        </span>
-      </a>
-
-      <!-- Card 3: Aluminium Bending Custom -->
-      <a href="katalog.html?kategori=bending-custom"
-        class="group w-full sm:w-[calc(50%-1rem)] lg:w-[calc((100%-4rem)/3)] bg-white rounded-2xl shadow-md border border-zinc-200 overflow-hidden hover:border-amber-400 hover:shadow-xl hover:-translate-y-1 transition flex flex-col items-center text-center p-8 space-y-4">
-        <div
-          class="w-20 h-20 bg-zinc-100 text-zinc-800 rounded-2xl flex items-center justify-center border border-zinc-200 shadow-inner">
-          <i class="fa-solid fa-gears text-3xl"></i>
-        </div>
-        <h3 class="text-xl font-bold text-zinc-900">Bending Custom</h3>
-        <p class="text-zinc-600 text-sm leading-relaxed flex-grow">
-          Jasa pemutaran/bending aluminium custom untuk stoper, tutup M, transom, dan profil khusus sesuai desain.
-        </p>
-        <span class="inline-flex items-center text-xs font-bold text-amber-600 group-hover:text-amber-700 pt-2">
-          Lihat Katalog <i class="fa-solid fa-arrow-right ml-1.5 transition-transform group-hover:translate-x-1"></i>
-        </span>
-      </a>
-
-      <!-- Card 4: Furniture Custom -->
-      <a href="katalog.html?kategori=kitchen-set-aluminium"
-        class="group w-full sm:w-[calc(50%-1rem)] lg:w-[calc((100%-4rem)/3)] bg-white rounded-2xl shadow-md border border-zinc-200 overflow-hidden hover:border-amber-400 hover:shadow-xl hover:-translate-y-1 transition flex flex-col items-center text-center p-8 space-y-4">
-        <div
-          class="w-20 h-20 bg-zinc-100 text-zinc-800 rounded-2xl flex items-center justify-center border border-zinc-200 shadow-inner">
-          <i class="fa-solid fa-kitchen-set text-3xl"></i>
-        </div>
-        <h3 class="text-xl font-bold text-zinc-900">Kitchen Set Aluminium</h3>
-        <p class="text-zinc-600 text-sm leading-relaxed flex-grow">
-          Pembuatan kitchen set aluminium anti-rayap/air, lemari bawah tangga, dan kabinet custom modern.
-        </p>
-        <span class="inline-flex items-center text-xs font-bold text-amber-600 group-hover:text-amber-700 pt-2">
-          Lihat Katalog <i class="fa-solid fa-arrow-right ml-1.5 transition-transform group-hover:translate-x-1"></i>
-        </span>
-      </a>
-
-      <!-- Card 5: Partisi Kaca / Tempered -->
-      <a href="katalog.html?kategori=partisi-kaca"
-        class="group w-full sm:w-[calc(50%-1rem)] lg:w-[calc((100%-4rem)/3)] bg-white rounded-2xl shadow-md border border-zinc-200 overflow-hidden hover:border-amber-400 hover:shadow-xl hover:-translate-y-1 transition flex flex-col items-center text-center p-8 space-y-4">
-        <div
-          class="w-20 h-20 bg-zinc-100 text-zinc-800 rounded-2xl flex items-center justify-center border border-zinc-200 shadow-inner">
-          <i class="fa-solid fa-border-all text-3xl"></i>
-        </div>
-        <h3 class="text-xl font-bold text-zinc-900">Partisi Kaca / Tempered</h3>
-        <p class="text-zinc-600 text-sm leading-relaxed flex-grow">
-          Partisi penyekat ruangan, pintu kaca frameless tempered untuk kantor, ruko, shower room, dan toko.
-        </p>
-        <span class="inline-flex items-center text-xs font-bold text-amber-600 group-hover:text-amber-700 pt-2">
-          Lihat Katalog <i class="fa-solid fa-arrow-right ml-1.5 transition-transform group-hover:translate-x-1"></i>
-        </span>
-      </a>
-
-      <!-- Card 6: Rangka Baja Ringan -->
-      <a href="katalog.html?kategori=baja-ringan"
-        class="group w-full sm:w-[calc(50%-1rem)] lg:w-[calc((100%-4rem)/3)] bg-white rounded-2xl shadow-md border border-zinc-200 overflow-hidden hover:border-amber-400 hover:shadow-xl hover:-translate-y-1 transition flex flex-col items-center text-center p-8 space-y-4">
-        <div
-          class="w-20 h-20 bg-zinc-100 text-zinc-800 rounded-2xl flex items-center justify-center border border-zinc-200 shadow-inner">
-          <i class="fa-solid fa-house-chimney text-3xl"></i>
-        </div>
-        <h3 class="text-xl font-bold text-zinc-900">Rangka Baja Ringan</h3>
-        <p class="text-zinc-600 text-sm leading-relaxed flex-grow">
-          Pemasangan atap dan konstruksi rangka baja ringan yang kokoh, stabil, kokoh, dan tahan benturan.
-        </p>
-        <span class="inline-flex items-center text-xs font-bold text-amber-600 group-hover:text-amber-700 pt-2">
-          Lihat Katalog <i class="fa-solid fa-arrow-right ml-1.5 transition-transform group-hover:translate-x-1"></i>
-        </span>
-      </a>
-
-      <!-- Card 7: Plafon Gypsum & PVC -->
-      <a href="katalog.html?kategori=plafon"
-        class="group w-full sm:w-[calc(50%-1rem)] lg:w-[calc((100%-4rem)/3)] bg-white rounded-2xl shadow-md border border-zinc-200 overflow-hidden hover:border-amber-400 hover:shadow-xl hover:-translate-y-1 transition flex flex-col items-center text-center p-8 space-y-4">
-        <div
-          class="w-20 h-20 bg-zinc-100 text-zinc-800 rounded-2xl flex items-center justify-center border border-zinc-200 shadow-inner">
-          <i class="fa-solid fa-layer-group text-3xl"></i>
-        </div>
-        <h3 class="text-xl font-bold text-zinc-900">Plafon (Gypsum & PVC)</h3>
-        <p class="text-zinc-600 text-sm leading-relaxed flex-grow">
-          Pemasangan plafon pvc elegan tahan air atau gypsum minimalis dengan pencahayaan drop ceiling.
-        </p>
-        <span class="inline-flex items-center text-xs font-bold text-amber-600 group-hover:text-amber-700 pt-2">
-          Lihat Katalog <i class="fa-solid fa-arrow-right ml-1.5 transition-transform group-hover:translate-x-1"></i>
-        </span>
-      </a>
-
-      <!-- Card 8: Besi Tempa -->
-      <a href="katalog.html?kategori=besi-tempa"
-        class="group w-full sm:w-[calc(50%-1rem)] lg:w-[calc((100%-4rem)/3)] bg-white rounded-2xl shadow-md border border-zinc-200 overflow-hidden hover:border-amber-400 hover:shadow-xl hover:-translate-y-1 transition flex flex-col items-center text-center p-8 space-y-4">
-        <div
-          class="w-20 h-20 bg-zinc-100 text-zinc-800 rounded-2xl flex items-center justify-center border border-zinc-200 shadow-inner">
-          <i class="fa-solid fa-shield-halved text-3xl"></i>
-        </div>
-        <h3 class="text-xl font-bold text-zinc-900">Besi Tempa</h3>
-        <p class="text-zinc-600 text-sm leading-relaxed flex-grow">
-          Pekerjaan besi tempa klasik & modern untuk pagar rumah, railing tangga, kanopi, dan tralis.
-        </p>
-        <span class="inline-flex items-center text-xs font-bold text-amber-600 group-hover:text-amber-700 pt-2">
-          Lihat Katalog <i class="fa-solid fa-arrow-right ml-1.5 transition-transform group-hover:translate-x-1"></i>
-        </span>
-      </a>
-
-      <!-- Card 9: Stainless Steel -->
-      <a href="katalog.html?kategori=stainless-steel"
-        class="group w-full sm:w-[calc(50%-1rem)] lg:w-[calc((100%-4rem)/3)] bg-white rounded-2xl shadow-md border border-zinc-200 overflow-hidden hover:border-amber-400 hover:shadow-xl hover:-translate-y-1 transition flex flex-col items-center text-center p-8 space-y-4">
-        <div
-          class="w-20 h-20 bg-zinc-100 text-zinc-800 rounded-2xl flex items-center justify-center border border-zinc-200 shadow-inner">
-          <i class="fa-solid fa-bars-staggered text-3xl"></i>
-        </div>
-        <h3 class="text-xl font-bold text-zinc-900">Stainless Steel</h3>
-        <p class="text-zinc-600 text-sm leading-relaxed flex-grow">
-          Pengerjaan bahan stainless steel mengkilap anti-karat untuk railing tangga, kanopi, dan balkon.
-        </p>
-        <span class="inline-flex items-center text-xs font-bold text-amber-600 group-hover:text-amber-700 pt-2">
-          Lihat Katalog <i class="fa-solid fa-arrow-right ml-1.5 transition-transform group-hover:translate-x-1"></i>
-        </span>
-      </a>
-
-      <!-- Card 10: Bangun Baru & Renovasi -->
-      <a href="katalog.html?kategori=bangun-renovasi"
-        class="group w-full sm:w-[calc(50%-1rem)] lg:w-[calc((100%-4rem)/3)] bg-white rounded-2xl shadow-md border border-zinc-200 overflow-hidden hover:border-amber-400 hover:shadow-xl hover:-translate-y-1 transition flex flex-col items-center text-center p-8 space-y-4">
-        <div
-          class="w-20 h-20 bg-zinc-100 text-zinc-800 rounded-2xl flex items-center justify-center border border-zinc-200 shadow-inner">
-          <i class="fa-solid fa-helmet-safety text-3xl"></i>
-        </div>
-        <h3 class="text-xl font-bold text-zinc-900">Bangun Baru & Renovasi</h3>
-        <p class="text-zinc-600 text-sm leading-relaxed flex-grow">
-          Jasa kontraktor pelaksana untuk pembangunan gedung/rumah baru serta renovasi total maupun parsial.
-        </p>
-        <span class="inline-flex items-center text-xs font-bold text-amber-600 group-hover:text-amber-700 pt-2">
-          Lihat Katalog <i class="fa-solid fa-arrow-right ml-1.5 transition-transform group-hover:translate-x-1"></i>
-        </span>
-      </a>
-
-      <!-- Card 11: Jasa Bongkar Gedung -->
-      <a href="katalog.html?kategori=bongkar-gedung"
-        class="group w-full sm:w-[calc(50%-1rem)] lg:w-[calc((100%-4rem)/3)] bg-white rounded-2xl shadow-md border border-zinc-200 overflow-hidden hover:border-amber-400 hover:shadow-xl hover:-translate-y-1 transition flex flex-col items-center text-center p-8 space-y-4">
-        <div
-          class="w-20 h-20 bg-zinc-100 text-zinc-800 rounded-2xl flex items-center justify-center border border-zinc-200 shadow-inner">
-          <i class="fa-solid fa-dumpster-fire text-3xl"></i>
-        </div>
-        <h3 class="text-xl font-bold text-zinc-900">Jasa Bongkar Gedung & Jual Beli Besi Tua</h3>
-        <p class="text-zinc-600 text-sm leading-relaxed flex-grow">
-          Layanan pembongkaran gedung, pabrik, atau bangunan tua secara aman & profesional, serta menerima jual beli
-          besi tua, aluminium bekas, dan scrap material bangunan.
-        </p>
-        <span class="inline-flex items-center text-xs font-bold text-amber-600 group-hover:text-amber-700 pt-2">
-          Lihat Katalog <i class="fa-solid fa-arrow-right ml-1.5 transition-transform group-hover:translate-x-1"></i>
-        </span>
-      </a>
-
-    </div>
-  </section>
-
-  <!-- Cara Pemesanan -->
-  <section id="pemesanan" class="py-16 bg-zinc-200/70">
-    <div class="max-w-3xl mx-auto px-4">
-      <div class="bg-white rounded-3xl shadow-lg border border-zinc-300 p-8 md:p-10 space-y-6">
-        <div class="text-center space-y-2">
-          <h2 class="text-2xl font-bold text-zinc-900">Konsultasi & Pemesanan Proyek</h2>
-          <p class="text-zinc-600 text-sm">Silakan kirim detail kebutuhan proyek Anda ke WhatsApp kami:</p>
-        </div>
-
-        <div
-          class="bg-zinc-950 text-zinc-200 p-6 rounded-2xl font-mono text-xs md:text-sm space-y-2 border border-amber-500/30">
-          <p class="text-amber-400 font-bold">// Format Pertanyaan / Order WA:</p>
-          <p>1. Nama Lengkap:</p>
-          <p>2. Jenis Pekerjaan: (Kusen Lengkung / Kitchen Set / Pagar / Renovasi / dll)</p>
-          <p>3. Ukuran / Volume Estimasi:</p>
-          <p>4. Alamat Proyek / Pengiriman:</p>
-          <p class="text-zinc-400 italic pt-2">*Sertakan juga foto denah, sketsa, atau foto lokasi jika ada.</p>
-        </div>
-
-        <div class="text-center">
-          <a href="https://wa.me/6281283831336?text=Halo%20PT%20Kekar%20Djaya%20Alumindo,%20saya%20ingin%20konsultasi%20mengenai%20proyek"
-            target="_blank"
-            class="inline-flex items-center justify-center bg-green-600 hover:bg-green-700 text-white font-bold px-8 py-3.5 rounded-xl shadow-lg transition">
-            <i class="fa-brands fa-whatsapp text-xl mr-2"></i> Kirim Format via WA
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Lokasi & Kontak -->
-  <section id="kontak" class="py-16 max-w-7xl mx-auto px-4">
-    <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
-      <div class="space-y-6">
-        <h2 class="text-3xl font-extrabold text-zinc-900">Kantor & Workshop Kami</h2>
-        <p class="text-zinc-600 text-sm leading-relaxed">
-          Silakan datang langsung ke workshop kami di Bogor untuk konsultasi teknis, melihat material sampel, atau
-          pembicaraan kerja sama proyek.
-        </p>
-
-        <div class="space-y-4 text-sm">
-          <div class="flex items-start space-x-3">
-            <i class="fa-solid fa-location-dot text-amber-600 text-xl mt-1"></i>
-            <div>
-              <strong>Alamat Lengkap:</strong><br>
-              Jl. Sholeh Iskandar No 80, RT 01 RW 01, Kayu Manis, Kec. Tanah Sereal, Kota Bogor, Jawa Barat 16169
-            </div>
-          </div>
-
-          <div class="flex items-center space-x-3">
-            <i class="fa-brands fa-whatsapp text-green-600 text-xl"></i>
-            <div>
-              <strong>WhatsApp / Telepon:</strong><br>
-              <a href="https://wa.me/6281283831336" class="text-amber-600 font-bold hover:underline">0812-8383-1336</a>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="bg-zinc-300 rounded-2xl overflow-hidden shadow-md h-72 border border-zinc-300">
-        <iframe title="Map Lokasi PT Kekar Djaya Alumindo"
-          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d583.329458716034!2d106.76702534631256!3d-6.531544609702434!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69c3000f96206b%3A0x7ef20d14959b3b57!2sPT.KEKAR%20DJAYA%20ALUMINDO!5e0!3m2!1sen!2sid!4v1796943081602!5m2!1sen!2sid"
-          width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
-          referrerpolicy="strict-origin-when-cross-origin""
-          width=" 100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
-        </iframe>
-      </div>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer class="bg-zinc-950 text-zinc-400 py-10 text-center text-xs border-t border-amber-500/20">
-    <div class="max-w-7xl mx-auto px-4 space-y-6">
-
-      <div class="flex flex-col items-center justify-center space-y-2">
-        <img src="logo.jpg" alt="Logo Footer"
-          class="h-10 w-auto object-contain rounded shadow border border-amber-500/30">
-        <p class="text-amber-400 font-extrabold text-sm tracking-wider">PT KEKAR DJAYA ALUMINDO</p>
-        <p class="text-zinc-400">Kontraktor & Supplier Bangunan - Bogor, Jawa Barat</p>
-      </div>
-
-      <!-- Social Media & Store Buttons -->
-      <div class="flex flex-wrap justify-center items-center gap-3 pt-2">
-        <a href="https://youtube.com/@muhnizarsyarief?si=kYhC1F0byvSTD_RB" target="_blank"
-          class="w-10 h-10 bg-zinc-900 hover:bg-red-600 text-white rounded-xl flex items-center justify-center transition shadow border border-zinc-800"
-          title="YouTube">
-          <i class="fa-brands fa-youtube text-lg"></i>
-        </a>
-        <a href="https://www.instagram.com/kekardjayaalumindo" target="_blank"
-          class="w-10 h-10 bg-zinc-900 hover:bg-amber-500 hover:text-zinc-950 text-white rounded-xl flex items-center justify-center transition shadow border border-zinc-800"
-          title="Instagram">
-          <i class="fa-brands fa-instagram text-lg"></i>
-        </a>
-        <a href="https://www.facebook.com/share/1DsCMbcDfX/" target="_blank"
-          class="w-10 h-10 bg-zinc-900 hover:bg-amber-500 hover:text-zinc-950 text-white rounded-xl flex items-center justify-center transition shadow border border-zinc-800"
-          title="Facebook">
-          <i class="fa-brands fa-facebook-f text-lg"></i>
-        </a>
-        <a href="https://www.tiktok.com/@kekardjayaalumindo" target="_blank"
-          class="w-10 h-10 bg-zinc-900 hover:bg-amber-500 hover:text-zinc-950 text-white rounded-xl flex items-center justify-center transition shadow border border-zinc-800"
-          title="TikTok">
-          <i class="fa-brands fa-tiktok text-lg"></i>
-        </a>
-        <a href="https://tk.tokopedia.com/ZSbPTbAkj/" target="_blank"
-          class="px-4 py-2.5 bg-zinc-900 hover:bg-green-600 text-white font-bold text-xs rounded-xl flex items-center transition shadow border border-zinc-800">
-          <i class="fa-solid fa-bag-shopping mr-2 text-green-400"></i> Tokopedia
-        </a>
-        <a href="https://id.shp.ee/aXK7TWPg?share_channel_code=1" target="_blank"
-          class="px-4 py-2.5 bg-zinc-900 hover:bg-orange-600 text-white font-bold text-xs rounded-xl flex items-center transition shadow border border-zinc-800">
-          <i class="fa-solid fa-cart-shopping mr-2 text-orange-400"></i> Shopee
-        </a>
-      </div>
-
-      <p class="text-zinc-600 pt-4 border-t border-zinc-900">&copy; 2026 PT Kekar Djaya Alumindo. All rights reserved.
-      </p>
     </div>
   </footer>
 
   <!-- Floating WA Button -->
-  <a href="https://wa.me/6281283831336?text=Halo%20PT%20Kekar%20Djaya%20Alumindo,%20saya%20ingin%20konsultasi"
-    target="_blank"
-    class="fixed bottom-6 right-6 bg-green-500 hover:bg-green-600 text-white w-14 h-14 rounded-full flex items-center justify-center shadow-2xl z-50 transition transform hover:scale-110">
+  <a href="https://wa.me/6281283831336" target="_blank" rel="noopener" aria-label="Chat WhatsApp"
+    class="fixed bottom-6 right-6 bg-[#25D366] hover:bg-[#1fb85a] text-white w-14 h-14 rounded-full flex items-center justify-center z-50 transition-transform hover:scale-105">
     <i class="fa-brands fa-whatsapp text-3xl"></i>
   </a>
+
+  <script>
+    // Mobile navigation toggle
+    var menuBtn = document.getElementById("mobile-menu-btn");
+    var mobileMenu = document.getElementById("mobile-menu");
+    if (menuBtn && mobileMenu) {
+      menuBtn.addEventListener("click", function () {
+        var isHidden = mobileMenu.classList.contains("hidden");
+        mobileMenu.classList.toggle("hidden", !isHidden);
+        menuBtn.setAttribute("aria-expanded", String(isHidden));
+        menuBtn.innerHTML = isHidden
+          ? '<i class="fa-solid fa-xmark text-base"></i>'
+          : '<i class="fa-solid fa-bars text-sm"></i>';
+      });
+      mobileMenu.querySelectorAll("a").forEach(function (link) {
+        link.addEventListener("click", function () {
+          mobileMenu.classList.add("hidden");
+          menuBtn.setAttribute("aria-expanded", "false");
+          menuBtn.innerHTML = '<i class="fa-solid fa-bars text-sm"></i>';
+        });
+      });
+    }
+
+    // FAQ accordion toggle
+    document.querySelectorAll(".faq-toggle").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var item = btn.closest(".faq-item");
+        var panel = item.querySelector(".faq-panel");
+        var icon = btn.querySelector(".faq-icon");
+        var isOpen = !panel.classList.contains("hidden");
+
+        document.querySelectorAll(".faq-item").forEach(function (other) {
+          other.querySelector(".faq-panel").classList.add("hidden");
+          other.querySelector(".faq-toggle").setAttribute("aria-expanded", "false");
+          other.querySelector(".faq-icon").textContent = "+";
+        });
+
+        if (!isOpen) {
+          panel.classList.remove("hidden");
+          btn.setAttribute("aria-expanded", "true");
+          icon.textContent = "×";
+        }
+      });
+    });
+  </script>
 
 </body>
 

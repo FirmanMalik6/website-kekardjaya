@@ -1,12 +1,20 @@
 /**
  * DATA KATALOG PRODUK & LAYANAN - PT KEKAR DJAYA ALUMINDO
  * ========================================================
+ * Kategori aktif (5 kategori):
+ * 1. kusen-aluminium        -> Jendela & Kusen Aluminium (12 produk)
+ * 2. jendela-bulat          -> Jendela Bulat (3 item siap diisi)
+ * 3. kitchen-set-aluminium  -> Kitchen Set Aluminium (10 produk)
+ * 4. jendela-lengkung       -> Jendela Lengkung (3 item siap diisi)
+ * 5. partisi-kaca           -> Partisi Kaca / Tempered (Coming Soon)
+ *
  * Cara menambah atau mengubah produk:
- * 1. Simpan foto produk di folder: images/katalog/ (contoh: images/katalog/kusen-hitam.jpg)
+ * 1. Simpan foto produk (rasio 1:1 agar tampil penuh) di folder: images/katalog/
  * 2. Cari kategori yang ingin diubah di bawah ini.
- * 3. Ubah teks "nama", "gambar", "harga", "deskripsi", atau "spesifikasi".
- *    - Jika foto belum ada, biarkan gambar: "" (kosong), tampilan akan otomatis memakai ikon placeholder.
- *    - Jika ingin menambah produk baru, cukup salin (copy-paste) satu blok { ... }, lalu pisahkan dengan koma (,).
+ * 3. Ubah teks "nama", "gambar", "harga", "deskripsi", atau "spesifikasi" / "ukuranOpsi".
+ *    - Jika foto belum ada, biarkan gambar: "" (kosong).
+ *    - Untuk menonaktifkan mode Coming Soon di Partisi Kaca / Tempered nanti,
+ *      ubah comingSoon: false lalu tambahkan item ke dalam array produk: [ ... ].
  */
 
 window.KATALOG_CONFIG = {
@@ -14,13 +22,20 @@ window.KATALOG_CONFIG = {
   companyName: "PT Kekar Djaya Alumindo"
 };
 
+window.KATALOG_ALIASES = {
+  "bending-custom": "jendela-bulat"
+};
+
 window.KATALOG_DATA = {
   "kusen-aluminium": {
+    kode: "01",
+    labelPendek: "Kusen & Jendela",
     judul: "Jendela & Kusen Aluminium",
     subjudul: "Pintu, Jendela Standar & Bentuk Custom",
     deskripsi: "Pembuatan dan pemasangan jendela, pintu, serta kusen aluminium standar maupun bentuk lengkung dan bulat. Tersedia berbagai merek dan pilihan warna.",
     icon: "fa-solid fa-door-closed",
     labelPoin: "Ukuran & Opsi",
+    comingSoon: false,
     produk: [
       {
         nama: "Jendela Kaca Modern Buka Samping & Jungkit",
@@ -109,53 +124,52 @@ window.KATALOG_DATA = {
     ]
   },
 
-  "bending-custom": {
-    judul: "Bending Custom",
-    subjudul: "Jasa Pemutaran & Tekuk Profil Aluminium",
-    deskripsi: "Layanan jasa bending/pemutaran profil aluminium custom untuk kebutuhan kontraktor maupun proyek arsitektur khusus sesuai mal/desain.",
-    icon: "fa-solid fa-gears",
+  "jendela-bulat": {
+    kode: "02",
+    labelPendek: "Jendela Bulat",
+    judul: "Jendela Bulat",
+    subjudul: "Pembuatan Jendela Bulat & Bending Aluminium Custom",
+    deskripsi: "Layanan pembuatan jendela bulat aluminium serta jasa pemutaran dan tekuk profil aluminium custom untuk stoper, tutup M, transom, maupun proyek arsitektur sesuai mal dan desain.",
+    icon: "fa-solid fa-circle-notch",
+    labelPoin: "Spesifikasi",
+    comingSoon: false,
     produk: [
       {
-        nama: "Bending Stoper & Tutup M",
-        gambar: "",
-        harga: "Hubungi untuk Harga",
-        deskripsi: "Jasa tekuk profil stoper dan tutup M secara presisi untuk kebutuhan perakitan kusen lengkung.",
-        spesifikasi: [
-          "Profil: Stoper, Tutup M, Open Back",
-          "Bisa bawa bahan sendiri atau terima beres",
-          "Hasil halus minim kerutan"
-        ]
+        nama: "Jendela Bulat Ornamen Ganda Kisi-Kisi Hitam",
+        gambar: "images/katalog/WhatsApp_Image_2026-12-24_at_5.30.48_36750f17.jpg",
+        harga: "Rp2.800.000",
+        deskripsi: "Jendela lingkaran dua daun buka samping berbingkai hitam dengan aksen kisi-kisi klasik untuk sirkulasi udara optimal dan tampilan estetik.",
+        labelPoin: "Ukuran & Opsi",
+        ukuranOpsi: ["Diameter default: 80 cm", "Ukuran custom tersedia"]
       },
       {
-        nama: "Bending Transom & Profil Khusus",
-        gambar: "",
-        harga: "Hubungi untuk Harga",
-        deskripsi: "Pemutaran profil transom, tiang, dan profil aluminium custom mengikuti pola lengkungan atau sudut khusus.",
-        spesifikasi: [
-          "Acuan: Mal triplek / file gambar ukuran",
-          "Cocok untuk proyek masjid, kafe, & villa",
-          "Kapasitas pengerjaan satuan & partai"
-        ]
+        nama: "Jendela Bulat Bukaan Pivot Hitam Minimalis",
+        gambar: "images/katalog/WhatsApp_Image_2026-12-24_at_5.30.48_561b164f.jpg",
+        harga: "Rp2.750.000",
+        deskripsi: "Jendela lingkaran dengan bukaan putar (pivot) berporos tengah dan kaca bening polos untuk sentuhan modern yang artistik.",
+        labelPoin: "Ukuran & Opsi",
+        ukuranOpsi: ["Diameter default: 120 cm", "Ukuran custom tersedia"]
       },
       {
-        nama: "Jasa Roll Aluminium Custom Proyek",
-        gambar: "",
-        harga: "Hubungi untuk Harga",
-        deskripsi: "Pengerjaan roll aluminium melengkung untuk kanopi, partisi lengkung, atau lis fasad bangunan.",
-        spesifikasi: [
-          "Radius lengkung fleksibel",
-          "Konsultasi teknis langsung di workshop",
-          "Pengerjaan cepat & akurat"
-        ]
+        nama: "Kusen Bulat Kaca Mati Ornamen",
+        gambar: "images/katalog/WhatsApp Image 2026-12-24 at 5.30.49 PM.jpeg",
+        harga: "Rp2.200.000",
+        deskripsi: "Jendela bulat kaca mati berbingkai hitam dengan ornamen kisi-kisi simetris untuk pencahayaan alami dan aksen arsitektur yang elegan.",
+        labelPoin: "Ukuran & Opsi",
+        ukuranOpsi: ["Diameter default: 120 cm", "Ukuran custom tersedia"]
       }
     ]
   },
 
   "kitchen-set-aluminium": {
+    kode: "03",
+    labelPendek: "Kitchen Set",
     judul: "Kitchen Set Aluminium",
     subjudul: "Kitchen Set & Kabinet Anti-Rayap",
     deskripsi: "Pembuatan furniture aluminium modern yang tahan air, anti-rayap, tidak lapuk, dan mudah dibersihkan dengan pilihan motif minimalis hingga serat kayu.",
     icon: "fa-solid fa-kitchen-set",
+    labelPoin: "Spesifikasi",
+    comingSoon: false,
     produk: [
       {
         nama: "Kitchen Set Aluminium Minimalis Custom",
@@ -172,7 +186,7 @@ window.KATALOG_DATA = {
         nama: "Kitchen Set Dapur Aluminium ACP",
         gambar: "images/katalog/1.jpg",
         harga: "Rp. 2.110.000",
-        deskripsi: "Kitchen set aluminium dengan beragam model dana dapat disesuaikan tata letaknya dengan kebutuhan dapur Anda. Anti rayap dan tidak mudah berkarat.",
+        deskripsi: "Kitchen set aluminium dengan beragam model dan dapat disesuaikan tata letaknya dengan kebutuhan dapur Anda. Anti rayap dan tidak mudah berkarat.",
         spesifikasi: [
           "Rangka aluminium serta panel ACP",
           "Finishing rapi sesuai interior rumah",
@@ -183,7 +197,7 @@ window.KATALOG_DATA = {
         nama: "Kitchen Set Aluminium Custom Minimalis Modern Kabinet Dapur Atas Bawah ACP",
         gambar: "images/katalog/Shopee_carousel_catalog_kitchen_set_6dfa0395.jpg",
         harga: "Rp. 2.115.000",
-        deskripsi: "Kitchen set aluminium yang bergaya soft dengan warna putih elegan dan dapat disesuaikan dengan ukuran dapur Anda",
+        deskripsi: "Kitchen set aluminium yang bergaya soft dengan warna putih elegan dan dapat disesuaikan dengan ukuran dapur Anda.",
         spesifikasi: [
           "Rangka aluminium serta panel ACP",
           "Soft design",
@@ -194,7 +208,7 @@ window.KATALOG_DATA = {
         nama: "Kitchen Set Aluminium ACP Minimalis Atas Bawah Motif Emas",
         gambar: "images/katalog/Premium_Modern_Kitchen_Catalog_slide_429a3431.jpg",
         harga: "Rp. 2.150.000",
-        deskripsi: "Kitchen set aluminium yang memberikan kesan mewah dengan warna emas elegan dan dapat disesuaikan dengan ukuran dapur Anda",
+        deskripsi: "Kitchen set aluminium yang memberikan kesan mewah dengan warna emas elegan dan dapat disesuaikan dengan ukuran dapur Anda.",
         spesifikasi: [
           "Rangka aluminium serta panel ACP",
           "Aksen emas di sudut-sudutnya",
@@ -216,18 +230,18 @@ window.KATALOG_DATA = {
         nama: "Kitchen Set Rak Piring Bawah Aluminium Minimalis Putih ACP Custom",
         gambar: "images/katalog/Aluminum_kitchen_set_customizati…_7dac369d.jpg",
         harga: "Rp. 2.115.000",
-        deskripsi: "Kitchen set yang di desain untuk rak bawah dengan berkualitas yang dapat meningkatkan kemewahan dan fungsionalitas di dapur rumah Anda",
+        deskripsi: "Kitchen set yang didesain untuk rak bawah berkualitas yang dapat meningkatkan kemewahan dan fungsionalitas di dapur rumah Anda.",
         spesifikasi: [
           "Rangka aluminium serta panel ACP",
           "Ventilasi untuk sirkulasi udara",
-          "Tahan dengan air dan anti lembap"
+          "Tahan air dan anti lembap"
         ]
       },
       {
         nama: "Kitchen Set Aluminium ACP Custom Motif Serat Kayu",
         gambar: "images/katalog/Kitchen_set_design_guidelines_e2685afe.jpg",
         harga: "Rp. 2.600.000",
-        deskripsi: "Desain dengan motif serat kayu memberikan kesan elegan dengan nuansa alam bagi dapur Anda",
+        deskripsi: "Desain dengan motif serat kayu memberikan kesan elegan dengan nuansa alam bagi dapur Anda.",
         spesifikasi: [
           "Rangka aluminium serta panel ACP",
           "Lemari atas dan bawah dengan serat kayu",
@@ -238,7 +252,7 @@ window.KATALOG_DATA = {
         nama: "Kitchen Set Motif Marmer Minimalis ACP Custom",
         gambar: "images/katalog/Kitchen_set_design_guidelines_1ad0a930.jpg",
         harga: "Rp. 2.300.000",
-        deskripsi: "Desain dengan motif marmer memberikan kesan mewah dan elegan bagi dapur Anda",
+        deskripsi: "Desain dengan motif marmer memberikan kesan mewah dan elegan bagi dapur Anda.",
         spesifikasi: [
           "Rangka aluminium serta panel ACP",
           "Lemari atas dan bawah dengan motif marmer",
@@ -249,11 +263,11 @@ window.KATALOG_DATA = {
         nama: "Kitchen Set Aluminium ACP Krem Cream Minimalis Custom Atas Bawah dengan LED",
         gambar: "images/katalog/Luxury_modern_kitchen_interior_d…_18e8159e.jpg",
         harga: "Rp. 2.115.000",
-        deskripsi: "Kitchen set aluminium dengan desain minimalis yang dilengkapi dengan lampu LED, memberikan kesan mewah dan elegan bagi dapur Anda",
+        deskripsi: "Kitchen set aluminium dengan desain minimalis yang dilengkapi lampu LED, memberikan kesan mewah dan elegan bagi dapur Anda.",
         spesifikasi: [
           "Rangka aluminium serta panel ACP",
           "Lampu LED strip di bagian bawah lemari atas",
-          "Dapat menyinari di kegelapan"
+          "Dapat menyinari area kerja dapur"
         ]
       },
       {
@@ -270,242 +284,55 @@ window.KATALOG_DATA = {
     ]
   },
 
+  "jendela-lengkung": {
+    kode: "04",
+    labelPendek: "Jendela Lengkung",
+    judul: "Jendela Lengkung",
+    subjudul: "Desain Jendela Lengkung Aluminium Custom",
+    deskripsi: "Pembuatan jendela lengkung aluminium presisi dengan profil halus untuk hunian modern, klasik Eropa, masjid, dan bangunan komersial. Ukuran dan warna dapat disesuaikan.",
+    icon: "fa-solid fa-archway",
+    labelPoin: "Ukuran & Opsi",
+    comingSoon: false,
+    produk: [
+      {
+        nama: "Jendela Lengkung Dua Daun Kisi-Kisi Hitam",
+        gambar: "images/katalog/WhatsApp_Image_2026-12-24_at_4.51.16_12481541.jpg",
+        harga: "Rp2.660.000",
+        deskripsi: "Jendela lengkung berbingkai hitam dengan dua daun simetris dan ornamen kisi-kisi klasik, menghadirkan sentuhan arsitektur mewah serta pencahayaan alami yang luas.",
+        ukuranOpsi: ["Ukuran default: 120 x 170 cm", "Ukuran custom tersedia"]
+      },
+      {
+        nama: "Jendela Lengkung Satu Daun Kisi-Kisi Hitam",
+        gambar: "images/katalog/WhatsApp_Image_2026-12-24_at_4.51.16_df9628e6.jpg",
+        harga: "Rp1.800.000",
+        deskripsi: "Jendela lengkung satu daun buka samping berbingkai hitam dengan aksen kisi-kisi, ideal untuk ruangan yang membutuhkan ventilasi optimal dengan gaya klasik modern.",
+        ukuranOpsi: ["Ukuran default: 60 x 170 cm", "Ukuran custom tersedia"]
+      },
+      {
+        nama: "Pintu Lengkung Kaca Ganda Kisi-Kisi Hitam",
+        gambar: "images/katalog/WhatsApp_Image_2026-12-24_at_4.51.16_f42ca044.jpg",
+        harga: "Rp2.600.000",
+        deskripsi: "Pintu dua daun model lengkung berbingkai hitam dengan kaca penuh dan kisi-kisi klasik, cocok sebagai akses utama maupun penghubung ke area taman atau teras.",
+        ukuranOpsi: ["Ukuran default: 100 x 180 cm", "Ukuran custom tersedia"]
+      },
+      {
+        nama: "Jendela Lengkung Jalusi Dua Daun Cokelat",
+        gambar: "images/katalog/WhatsApp_Image_2026-12-24_at_4.51.17_3a34eb27.jpg",
+        harga: "Rp2.700.000",
+        deskripsi: "Jendela lengkung berbingkai cokelat gelap yang memadukan kaca mati di bagian atas dan dua daun jalusi (krepyak) di bagian bawah untuk sirkulasi udara sekaligus privasi.",
+        ukuranOpsi: ["Ukuran default: 120 x 160 cm", "Ukuran custom tersedia"]
+      }
+    ]
+  },
   "partisi-kaca": {
+    kode: "05",
+    labelPendek: "Partisi Kaca",
     judul: "Partisi Kaca / Tempered",
-    subjudul: "Penyekat Ruangan & Pintu Frameless",
-    deskripsi: "Pemasangan partisi kaca dan pintu tempered frameless untuk kantor, ruko, ruang rapat, shower kamar mandi, dan etalase toko.",
+    subjudul: "Katalog Produk Segera Hadir",
+    deskripsi: "Partisi penyekat ruangan dan pintu kaca tempered frameless untuk kantor, ruko, shower room, dan toko. Katalog produk sedang dalam tahap persiapan.",
     icon: "fa-solid fa-border-all",
-    produk: [
-      {
-        nama: "Partisi Kaca Kantor (Frameless / Frame)",
-        gambar: "",
-        harga: "Hubungi untuk Harga",
-        deskripsi: "Sekat ruangan kantor yang modern, terang, dan membantu meredam kebisingan antar ruangan.",
-        spesifikasi: [
-          "Ketebalan Kaca: 10mm / 12mm Tempered",
-          "Opsi: Full kaca atau kombinasi rangka aluminium",
-          "Opsional stiker sandblast / logo kantor"
-        ]
-      },
-      {
-        nama: "Pintu Kaca Tempered Floor Hinge",
-        gambar: "",
-        harga: "Hubungi untuk Harga",
-        deskripsi: "Pintu kaca frameless lengkap dengan engsel tanam (floor hinge), patch fitting, dan handle stainless.",
-        spesifikasi: [
-          "Kaca: 12mm Tempered Safety Glass",
-          "Aksesori: Floor Hinge & Patch Fitting",
-          "Cocok untuk lobi, ruko, & klinik"
-        ]
-      },
-      {
-        nama: "Shower Box / Partisi Kamar Mandi",
-        gambar: "",
-        harga: "Hubungi untuk Harga",
-        deskripsi: "Penyekat area basah dan kering kamar mandi menggunakan kaca tempered yang kuat dan higienis.",
-        spesifikasi: [
-          "Kaca: 10mm Tempered",
-          "Model: Sliding atau Swing",
-          "Aksesori stainless tahan karat"
-        ]
-      }
-    ]
-  },
-
-  "baja-ringan": {
-    judul: "Rangka Baja Ringan",
-    subjudul: "Konstruksi Atap & Kanopi Kokoh",
-    deskripsi: "Pemasangan rangka atap dan kanopi baja ringan berstandar SNI yang kuat, tahan karat, anti-rayap, dan dikerjakan oleh tenaga berpengalaman.",
-    icon: "fa-solid fa-house-chimney",
-    produk: [
-      {
-        nama: "Rangka Atap Baja Ringan",
-        gambar: "",
-        harga: "Hubungi untuk Harga",
-        deskripsi: "Konstruksi kuda-kuda atap rumah, ruko, atau gudang menggunakan profil kanal C dan reng berkualitas.",
-        spesifikasi: [
-          "Ketebalan Kanal C: 0.75mm / 1.00mm",
-          "Opsi Penutup: Genteng Metal, Spandek, UPVC",
-          "Perhitungan struktur rapi & aman"
-        ]
-      },
-      {
-        nama: "Kanopi Baja Ringan Minimalis",
-        gambar: "",
-        harga: "Hubungi untuk Harga",
-        deskripsi: "Kanopi carport atau teras menggunakan rangka baja ringan double/cremona dengan atap sesuai pilihan.",
-        spesifikasi: [
-          "Atap: Alderon / Spandek Pasir / Solarflat",
-          "Finishing cat opsional",
-          "Pengerjaan cepat 1–3 hari"
-        ]
-      }
-    ]
-  },
-
-  "plafon": {
-    judul: "Plafon (Gypsum & PVC)",
-    subjudul: "Interior Plafon Elegan & Rapi",
-    deskripsi: "Jasa pemasangan plafon PVC tahan air maupun plafon gypsum minimalis dengan model flat, drop ceiling, dan pencahayaan hidden LED.",
-    icon: "fa-solid fa-layer-group",
-    produk: [
-      {
-        nama: "Plafon PVC Anti-Air",
-        gambar: "",
-        harga: "Hubungi untuk Harga",
-        deskripsi: "Plafon modern berbahan PVC yang tahan rembesan air, anti-rayap, ringan, dan tidak perlu dicat ulang.",
-        spesifikasi: [
-          "Motif: Putih polos, marmer, urat kayu",
-          "Rangka: Hollow Galvalum",
-          "Include list profil tepi"
-        ]
-      },
-      {
-        nama: "Plafon Gypsum Flat & Drop Ceiling",
-        gambar: "",
-        harga: "Hubungi untuk Harga",
-        deskripsi: "Plafon gypsum dengan sambungan halus tanpa sambungan terlihat, siap untuk model drop ceiling dan lampu LED strip.",
-        spesifikasi: [
-          "Papan Gypsum: 9mm berkualitas",
-          "Rangka: Hollow Galvanis / Meni",
-          "Finishing rapi siap cat"
-        ]
-      }
-    ]
-  },
-
-  "besi-tempa": {
-    judul: "Besi Tempa",
-    subjudul: "Pagar, Railing & Kanopi Klasik/Modern",
-    deskripsi: "Pembuatan dan pemasangan besi tempa klasik bermotif maupun besi minimalis modern untuk pagar rumah, railing tangga, balkon, kanopi, dan teralis.",
-    icon: "fa-solid fa-shield-halved",
-    produk: [
-      {
-        nama: "Pagar Besi Tempa Klasik & Minimalis",
-        gambar: "",
-        harga: "Hubungi untuk Harga",
-        deskripsi: "Pagar gerbang dorong atau lipat dengan ornamen besi tempa mewah maupun garis minimalis yang kokoh.",
-        spesifikasi: [
-          "Material: Besi Nako / Hollow Galvanis",
-          "Finishing: Cat dasar anti-karat + warna pilihan",
-          "Desain custom sesuai fasad"
-        ]
-      },
-      {
-        nama: "Railing Tangga & Balkon Besi Tempa",
-        gambar: "",
-        harga: "Hubungi untuk Harga",
-        deskripsi: "Pengaman tangga dan balkon dengan motif artistik klasik atau modern yang aman dan tahan lama.",
-        spesifikasi: [
-          "Ketinggian standar keamanan bangunan",
-          "Opsi pegangan kayu / besi",
-          "Las rapi & kuat"
-        ]
-      },
-      {
-        nama: "Kanopi & Teralis Besi",
-        gambar: "",
-        harga: "Hubungi untuk Harga",
-        deskripsi: "Kanopi rangka besi hollow/WF serta teralis jendela pengaman rumah dengan desain custom.",
-        spesifikasi: [
-          "Atap Kanopi: Kaca Tempered / Alderon / Polycarbonate",
-          "Anti-karat & tahan cuaca",
-          "Survei ukur ke lokasi"
-        ]
-      }
-    ]
-  },
-
-  "stainless-steel": {
-    judul: "Stainless Steel",
-    subjudul: "Railing, Kanopi & Pekerjaan Anti-Karat",
-    deskripsi: "Pengerjaan material stainless steel mengkilap maupun hairline anti-karat untuk railing tangga, balkon, pagar, dan kanopi.",
-    icon: "fa-solid fa-bars-staggered",
-    produk: [
-      {
-        nama: "Railing Tangga Stainless + Kaca",
-        gambar: "",
-        harga: "Hubungi untuk Harga",
-        deskripsi: "Kombinasi tiang dan handrail stainless steel dengan kaca tempered untuk tampilan bangunan yang bersih dan mewah.",
-        spesifikasi: [
-          "Grade Material: Stainless 201 / 304",
-          "Finishing: Kilap (Mirror) atau Hairline",
-          "Opsi: Full pipa atau kombinasi kaca"
-        ]
-      },
-      {
-        nama: "Pagar & Kanopi Stainless Steel",
-        gambar: "",
-        harga: "Hubungi untuk Harga",
-        deskripsi: "Pagar dan kanopi berbahan stainless steel yang bebas karat dan minim perawatan jangka panjang.",
-        spesifikasi: [
-          "Sambungan las argon rapi",
-          "Tahan korosi luar ruangan",
-          "Desain custom sesuai ukuran lokasi"
-        ]
-      }
-    ]
-  },
-
-  "bangun-renovasi": {
-    judul: "Bangun Baru & Renovasi",
-    subjudul: "Kontraktor Pelaksana Rumah, Ruko & Gedung",
-    deskripsi: "Layanan kontraktor pelaksana untuk pembangunan baru maupun renovasi total dan parsial dengan RAB transparan serta pengawasan teknis berpengalaman.",
-    icon: "fa-solid fa-helmet-safety",
-    produk: [
-      {
-        nama: "Jasa Bangun Baru (Rumah / Ruko / Gudang)",
-        gambar: "",
-        harga: "Hubungi untuk Survei & RAB",
-        deskripsi: "Pengerjaan pembangunan dari nol mulai dari pekerjaan struktur, dinding, atap, hingga finishing menyeluruh.",
-        spesifikasi: [
-          "Sistem borongan penuh atau jasa",
-          "Penyusunan RAB jelas dan terukur",
-          "Garansi kerapian pekerjaan"
-        ]
-      },
-      {
-        nama: "Renovasi Total & Parsial",
-        gambar: "",
-        harga: "Hubungi untuk Survei & RAB",
-        deskripsi: "Renovasi fasad, penambahan lantai/ruangan, perbaikan atap bocor, hingga peremajaan interior kantor atau toko.",
-        spesifikasi: [
-          "Survei lokasi & konsultasi teknis gratis",
-          "Jadwal pengerjaan terencana",
-          "Area layanan Bogor & Jabodetabek"
-        ]
-      }
-    ]
-  },
-
-  "bongkar-gedung": {
-    judul: "Jasa Bongkar Gedung & Jual Beli Besi Tua",
-    subjudul: "Pembongkaran Aman & Beli Scrap Material",
-    deskripsi: "Layanan pembongkaran gedung, pabrik, gudang, atau bangunan tua secara aman dan profesional, sekaligus menerima jual beli besi tua, aluminium bekas, dan scrap material.",
-    icon: "fa-solid fa-dumpster-fire",
-    produk: [
-      {
-        nama: "Jasa Bongkar Gedung, Pabrik & Bangunan Tua",
-        gambar: "",
-        harga: "Hubungi untuk Survei Lokasi",
-        deskripsi: "Pembongkaran struktur bangunan bertingkat, gudang baja, atau rumah lama dengan prosedur keselamatan kerja dan pembersihan puing.",
-        spesifikasi: [
-          "Tim bongkar berpengalaman & terorganisir",
-          "Bisa sistem borongan atau tukar nilai material",
-          "Include pembersihan area"
-        ]
-      },
-      {
-        nama: "Jual Beli Besi Tua, Aluminium & Scrap",
-        gambar: "",
-        harga: "Harga Mengikuti Pasar & Tonase",
-        deskripsi: "Menerima pembelian besi bekas bongkaran, sisa profil aluminium, tembaga, kabel, dan material scrap proyek dalam jumlah besar maupun sedang.",
-        spesifikasi: [
-          "Timbangan jujur & transparan",
-          "Pembayaran cepat di tempat",
-          "Siap jemput ke lokasi proyek/gudang"
-        ]
-      }
-    ]
+    labelPoin: "Spesifikasi",
+    comingSoon: true,
+    produk: []
   }
 };
